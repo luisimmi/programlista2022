@@ -1,1245 +1,1239 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml, https://raw.githubusercontent.com/Icastresana/lista1/refs/heads/main/epg.xml"
 
-# --- Miércoles25 de Noviembre de 2026 ---
-#EXTINF:-1 group-title='NBA', 04:00 - REGULAR Dallas Mavericks - Denver Nuggets
+# --- Martes1 de Diciembre de 2026 ---
+#EXTINF:-1 group-title='NBA', 01:30 - REGULAR Los Angeles Lakers - Houston Rockets
 acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
-#EXTINF:-1 group-title='NBA', 04:00 - REGULAR Dallas Mavericks - Denver Nuggets
+#EXTINF:-1 group-title='NBA', 01:30 - REGULAR Los Angeles Lakers - Houston Rockets
 acestream://217e5f172d4c704c5eec739fed672a53521e8f98
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Atlético de Madrid - Viking
-acestream://97df5b7824948972d041d8ca2a4d29c90b641bc9
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Atlético de Madrid - Viking
-acestream://91af434b0bb521189286f8cbbab1aed39d7536fe
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Atlético de Madrid - Viking
-acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Atlético de Madrid - Viking
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Atlético de Madrid - Viking
-acestream://63e4713e8379f2ebf5e6ed9aa00fbf78ebae7439
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Atlético de Madrid - Viking
-acestream://931fd4c24398a24beb9b6ede856ca34339ff2c22
-#EXTINF:-1 group-title='Tenis', 16:00 - DAVIS Italia - Corea
-acestream://6b15368775693c33c49fab02e7900c1976a5da90
-#EXTINF:-1 group-title='Tenis', 16:00 - DAVIS Italia - Corea
-acestream://8cd8fd69c6755ec452e9e74b33a0d1a653452191
-#EXTINF:-1 group-title='Tenis', 16:00 - DAVIS Italia - Corea
-acestream://3774d8feab016ca766b35ea8488e7514ca30e0ee
-#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Dinamarca - Argentina
-acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Dinamarca - Argentina
-acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
-#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Dinamarca - Argentina
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Dinamarca - Argentina
-acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Sabah - Barcelona
-acestream://97df5b7824948972d041d8ca2a4d29c90b641bc9
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Sabah - Barcelona
-acestream://91af434b0bb521189286f8cbbab1aed39d7536fe
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Sabah - Barcelona
-acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Sabah - Barcelona
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Sabah - Barcelona
-acestream://63e4713e8379f2ebf5e6ed9aa00fbf78ebae7439
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Sabah - Barcelona
-acestream://931fd4c24398a24beb9b6ede856ca34339ff2c22
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Slavia Praga - Villarreal
-acestream://4416843c96b7f7a1bc55c476091a60fff0922bc7
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Slavia Praga - Villarreal
-acestream://320bee0fbdf2a168d47810236985a7c40b4f85c9
-#EXTINF:-1 group-title='Fútbol', 19:00 - DE LA REINA Sporting Huelva - Badalona
-acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Fútbol', 19:00 - DE LA REINA Sporting Huelva - Badalona
-acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
-#EXTINF:-1 group-title='Fútbol', 19:00 - DE LA REINA Sporting Huelva - Badalona
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Fútbol', 19:00 - DE LA REINA Sporting Huelva - Badalona
-acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
-#EXTINF:-1 group-title='Baloncesto', 19:00 - FEMENINA Flammes Carolo - Valencia Basket M+ Baloncesto
-4
-#EXTINF:-1 group-title='Baloncesto', 20:00 - FEMENINA Casademont Zaragoza - Athinaikos
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Baloncesto', 20:00 - FEMENINA Casademont Zaragoza - Athinaikos
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Baloncesto', 20:00 - FEMENINA Casademont Zaragoza - Athinaikos
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Baloncesto', 20:30 - Baskonia - Efes M+ Baloncesto
-2
-#EXTINF:-1 group-title='Baloncesto', 20:45 - Real Madrid - Zalgiris
-acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Baloncesto', 20:45 - Real Madrid - Zalgiris
-acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Baloncesto', 20:45 - Real Madrid - Zalgiris
-acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE At. Madrid - Viking
-acestream://74ab4e4ec7e2da001f473ca40893b7307b8029c5
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE At. Madrid - Viking
-acestream://8156912ae14f6174a19c8a4efcf36a06e847f632
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE PSG - Roma
-acestream://4416843c96b7f7a1bc55c476091a60fff0922bc7
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE PSG - Roma
-acestream://320bee0fbdf2a168d47810236985a7c40b4f85c9
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brujas - Liverpool M+ Liga de Campeones
-5
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Inter - Stuttgart M+ Liga de Campeones
-6
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Lille - Bayern Múnich M+ Liga de Campeones
-7
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Sporting Portugal - Manchester Utd. M+ Liga de Campeones
-8
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Shakhtar - Fenerbahçe M+ Liga de Campeones
-9
-#EXTINF:-1 group-title='NBA', 23:00 - REGULAR Miami Heat - Philadelphia 76ers
-acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
-#EXTINF:-1 group-title='NBA', 23:00 - REGULAR Miami Heat - Philadelphia 76ers
-acestream://217e5f172d4c704c5eec739fed672a53521e8f98
-
-# --- Jueves26 de Noviembre de 2026 ---
-#EXTINF:-1 group-title='Fútbol', 01:00 - CLAUSURA Boca Juniors - Independiente Rivadavia
-acestream://97df5b7824948972d041d8ca2a4d29c90b641bc9
-#EXTINF:-1 group-title='Fútbol', 01:00 - CLAUSURA Boca Juniors - Independiente Rivadavia
-acestream://91af434b0bb521189286f8cbbab1aed39d7536fe
-#EXTINF:-1 group-title='Fútbol', 01:00 - CLAUSURA Boca Juniors - Independiente Rivadavia
-acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
-#EXTINF:-1 group-title='Fútbol', 01:00 - CLAUSURA Boca Juniors - Independiente Rivadavia
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 group-title='Fútbol', 01:00 - CLAUSURA Boca Juniors - Independiente Rivadavia
-acestream://63e4713e8379f2ebf5e6ed9aa00fbf78ebae7439
-#EXTINF:-1 group-title='Fútbol', 01:00 - CLAUSURA Boca Juniors - Independiente Rivadavia
-acestream://931fd4c24398a24beb9b6ede856ca34339ff2c22
-#EXTINF:-1 group-title='NBA', 01:30 - REGULAR Minnesota Timberwolves - Oklahoma City Thunder
-acestream://965b249321adbf3a1459f94c17f624022889fb8d
-#EXTINF:-1 group-title='NFL', 02:00 - 12 Green Bay Packers - Los Angeles Rams
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Carolina Panthers - Tampa Bay Buccaneers
 acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
-#EXTINF:-1 group-title='NFL', 02:00 - 12 Green Bay Packers - Los Angeles Rams
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Carolina Panthers - Tampa Bay Buccaneers
 acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
-#EXTINF:-1 group-title='NFL', 02:00 - 12 Green Bay Packers - Los Angeles Rams
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Carolina Panthers - Tampa Bay Buccaneers
 acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='NFL', 02:00 - 12 Green Bay Packers - Los Angeles Rams
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Carolina Panthers - Tampa Bay Buccaneers
 acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='NFL', 02:00 - 12 Green Bay Packers - Los Angeles Rams
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Carolina Panthers - Tampa Bay Buccaneers
 acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='NFL', 02:00 - 12 Green Bay Packers - Los Angeles Rams
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Carolina Panthers - Tampa Bay Buccaneers
 acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Tenis', 10:00 - DAVIS Gran Bretaña - Alemania
-acestream://6b15368775693c33c49fab02e7900c1976a5da90
-#EXTINF:-1 group-title='Tenis', 10:00 - DAVIS Gran Bretaña - Alemania
-acestream://8cd8fd69c6755ec452e9e74b33a0d1a653452191
-#EXTINF:-1 group-title='Tenis', 10:00 - DAVIS Gran Bretaña - Alemania
-acestream://3774d8feab016ca766b35ea8488e7514ca30e0ee
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 1
-acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 1
-acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 1
-acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 1
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 group-title='Fútbol', 16:00 - SUB-17 Marruecos - España
+#EXTINF:-1 group-title='Motos', 09:50 - PRETEMPORADA MotoGP (Valencia)
+acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
+#EXTINF:-1 group-title='Motos', 09:50 - PRETEMPORADA MotoGP (Valencia)
+acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
+#EXTINF:-1 group-title='Motos', 09:50 - PRETEMPORADA MotoGP (Valencia)
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Motos', 09:50 - PRETEMPORADA MotoGP (Valencia)
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Motos', 09:50 - PRETEMPORADA MotoGP (Valencia)
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Motos', 09:50 - PRETEMPORADA MotoGP (Valencia)
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Sesión Vespertina (Pekín)
 acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Fútbol', 16:00 - SUB-17 Marruecos - España
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Sesión Vespertina (Pekín)
 acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
-#EXTINF:-1 group-title='Fútbol', 16:00 - SUB-17 Marruecos - España
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Sesión Vespertina (Pekín)
 acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Fútbol', 16:00 - SUB-17 Marruecos - España
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Sesión Vespertina (Pekín)
 acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
-#EXTINF:-1 group-title='Tenis', 17:00 - DAVIS Austria - España
-acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Tenis', 17:00 - DAVIS Austria - España
-acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Tenis', 17:00 - DAVIS Austria - España
-acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Baloncesto', 17:30 - MUNDIAL Lituania - Serbia M+ Baloncesto
-2
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Celta - Bournemouth
-acestream://97df5b7824948972d041d8ca2a4d29c90b641bc9
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Celta - Bournemouth
-acestream://91af434b0bb521189286f8cbbab1aed39d7536fe
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Celta - Bournemouth
-acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Celta - Bournemouth
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Celta - Bournemouth
-acestream://63e4713e8379f2ebf5e6ed9aa00fbf78ebae7439
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Celta - Bournemouth
-acestream://931fd4c24398a24beb9b6ede856ca34339ff2c22
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Iberia Tbilisi - Getafe
-acestream://74ab4e4ec7e2da001f473ca40893b7307b8029c5
-#EXTINF:-1 group-title='Fútbol', 18:45 - LEAGUE Iberia Tbilisi - Getafe
-acestream://8156912ae14f6174a19c8a4efcf36a06e847f632
-#EXTINF:-1 group-title='Baloncesto', 19:00 - MUNDIAL Montenegro - España
+#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Francia - Uganda
 acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Baloncesto', 19:00 - MUNDIAL Montenegro - España
+#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Francia - Uganda
 acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
-#EXTINF:-1 group-title='Baloncesto', 19:00 - MUNDIAL Montenegro - España
+#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Francia - Uganda
 acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Baloncesto', 19:00 - MUNDIAL Montenegro - España
+#EXTINF:-1 group-title='Fútbol', 16:30 - SUB-17 Francia - Uganda
 acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
-#EXTINF:-1 group-title='Baloncesto', 19:00 - MUNDIAL Grecia - Georgia M+ Baloncesto
-4
-#EXTINF:-1 group-title='NFL', 19:00 - 12 Chicago Bears - Detroit Lions
-acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
-#EXTINF:-1 group-title='NFL', 19:00 - 12 Chicago Bears - Detroit Lions
-acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
-#EXTINF:-1 group-title='NFL', 19:00 - 12 Chicago Bears - Detroit Lions
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='NFL', 19:00 - 12 Chicago Bears - Detroit Lions
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='NFL', 19:00 - 12 Chicago Bears - Detroit Lions
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='NFL', 19:00 - 12 Chicago Bears - Detroit Lions
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Baloncesto', 20:00 - MUNDIAL Italia - Turquía M+ Baloncesto
-2
-#EXTINF:-1 group-title='Baloncesto', 20:00 - MUNDIAL Portugal - Ucrania M+ Baloncesto
-3
-#EXTINF:-1 group-title='Baloncesto', 20:30 - MUNDIAL Islandia - Bosnia Herzegovina M+ Baloncesto
-5
-#EXTINF:-1 group-title='Balonmano', 20:30 - LEAGUE Barcelona - GOG
-acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
-#EXTINF:-1 group-title='Balonmano', 20:30 - LEAGUE Barcelona - GOG
-acestream://21bc11d195f5753c396e390c215952d21541d04d
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Crystal Palace - Real Sociedad
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Crystal Palace - Real Sociedad
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Crystal Palace - Real Sociedad
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-
-# --- Viernes27 de Noviembre de 2026 ---
-#EXTINF:-1 group-title='NFL', 02:20 - 12 Kansas City Chiefs - Buffalo Bills
-acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
-#EXTINF:-1 group-title='NFL', 02:20 - 12 Kansas City Chiefs - Buffalo Bills
-acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
-#EXTINF:-1 group-title='NFL', 02:20 - 12 Kansas City Chiefs - Buffalo Bills
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='NFL', 02:20 - 12 Kansas City Chiefs - Buffalo Bills
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='NFL', 02:20 - 12 Kansas City Chiefs - Buffalo Bills
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='NFL', 02:20 - 12 Kansas City Chiefs - Buffalo Bills
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 2
-acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 2
-acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 2
-acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 2
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 group-title='Fútbol', 15:15 - SAUDÍ Al Qadisiyah - Al Fayha
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Fútbol', 15:15 - SAUDÍ Al Qadisiyah - Al Fayha
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Fútbol', 15:15 - SAUDÍ Al Qadisiyah - Al Fayha
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Tenis', 16:00 - FINALS Italia - República Checa
-acestream://6b15368775693c33c49fab02e7900c1976a5da90
-#EXTINF:-1 group-title='Tenis', 16:00 - FINALS Italia - República Checa
-acestream://8cd8fd69c6755ec452e9e74b33a0d1a653452191
-#EXTINF:-1 group-title='Tenis', 16:00 - FINALS Italia - República Checa
-acestream://3774d8feab016ca766b35ea8488e7514ca30e0ee
-#EXTINF:-1 group-title='Baloncesto', 16:00 - U Barcelona - Burgos
-acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
-#EXTINF:-1 group-title='Baloncesto', 16:00 - U Barcelona - Burgos
-acestream://217e5f172d4c704c5eec739fed672a53521e8f98
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL Estonia - Francia M+ Baloncesto
-3
-#EXTINF:-1 group-title='Baloncesto', 18:30 - MUNDIAL Letonia - Alemania M+
-Baloncesto
-#EXTINF:-1 group-title='Fútbol', 19:00 - RFEF Bilbao Athletic - Cultural
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 19:00 - RFEF Bilbao Athletic - Cultural
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 19:00 - RFEF Bilbao Athletic - Cultural
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 19:00 - RFEF Bilbao Athletic - Cultural
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='Baloncesto', 19:00 - MUNDIAL Suecia - Hungría M+ Baloncesto
-2
-#EXTINF:-1 group-title='Baloncesto', 19:00 - U Real Madrid - Fundación CB Canarias
-acestream://965b249321adbf3a1459f94c17f624022889fb8d
-#EXTINF:-1 group-title='Baloncesto', 20:00 - MUNDIAL Países Bajos - Israel M+ Baloncesto
-5
-#EXTINF:-1 group-title='Baloncesto', 20:00 - MUNDIAL Eslovenia - Finlandia M+ Baloncesto
-4
-#EXTINF:-1 group-title='Fútbol', 20:30 - HYPERMOTION CD Leganés - CE Sabadell
+#EXTINF:-1 group-title='Fútbol', 18:00 - DE ALEMANIA Stuttgart - Dynamo Dresden
 Replay
-#EXTINF:-1 group-title='Baloncesto', 20:30 - U Força Lleida - Bilbao Basket
-acestream://f4db7197aa4b9487014ba348fca3f78121ac2cae
-#EXTINF:-1 group-title='Baloncesto', 20:45 - MUNDIAL Polonia - Croacia M+ Baloncesto
-3
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Levante UD - R. Racing Club
-acestream://f863873de9f7b2996dde19a0657dd89835af3007
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Levante UD - R. Racing Club
-acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Levante UD - R. Racing Club
-acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Levante UD - R. Racing Club
-acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Levante UD - R. Racing Club
-acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Levante UD - R. Racing Club
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Levante UD - R. Racing Club
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Nottingham Forest - Chelsea
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Nottingham Forest - Chelsea
-acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Nottingham Forest - Chelsea
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Nottingham Forest - Chelsea
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Nottingham Forest - Chelsea
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Nottingham Forest - Chelsea
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Nottingham Forest - Chelsea
-acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://dc4ccb9e72550bc72be9360aa7d77e337ad11ecc
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://2773b39926d15dd3d9495d94c4050604792d7031
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://37d6f1aabcde81ee6e4873b4db6b7bb8964af8bf
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://5c910d614894635153a7d42de98cc2e4a958a53f
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://24f940fef7e270b6b3ae5d9dc713a80c8345cfba
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://7aa9cc819c6fa781dea6b4de3aa5393258b766d8
-#EXTINF:-1 group-title='Balonmano', 21:00 - ASOBAL Atlético Valladolid - La Rioja
-acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
-#EXTINF:-1 group-title='Fútbol', 21:15 - RFEF Hércules - Antequera
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 21:15 - RFEF Hércules - Antequera
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 21:15 - RFEF Hércules - Antequera
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 21:15 - RFEF Hércules - Antequera
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Cuartos de Final)
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Cuartos de Final)
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Cuartos de Final)
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-
-# --- Sábado28 de Noviembre de 2026 ---
-#EXTINF:-1 group-title='Rugby', 06:50 - SERIES Dubai
-acestream://58a4c880ab18486d914751db32a12760e74b75a4
-#EXTINF:-1 group-title='Rugby', 06:50 - SERIES Dubai
-acestream://37825883ed185365e3194a79207347f6c7bd5ba5
-#EXTINF:-1 group-title='Rugby', 06:50 - SERIES Dubai
-acestream://590a1f4546e3a0d5d419b62b8177b44d6ce0339f
-#EXTINF:-1 group-title='Rugby', 06:50 - SERIES Dubai
-acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
-#EXTINF:-1 group-title='F.', 11:00 - PRIMERA IBERDROLA Poio Pescamar - Futsi Atlético Navalcarnero
-acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='F.', 11:00 - PRIMERA IBERDROLA Poio Pescamar - Futsi Atlético Navalcarnero
-acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
-#EXTINF:-1 group-title='F.', 11:00 - PRIMERA IBERDROLA Poio Pescamar - Futsi Atlético Navalcarnero
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='F.', 11:00 - PRIMERA IBERDROLA Poio Pescamar - Futsi Atlético Navalcarnero
-acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://ef9dcc4eaac36a0f608b52a31f8ab237859e071a
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://332d8fdeb9c51385230b8c9448e047ccc4a6355d
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://f828a32d8ea03a3cabd3ce3ebecb249ec111c7e5
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://5d3f582738467aaf213e408601aca5cc13fa9359
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://3692ea4cdda97eb0062ed5d656ebd61f149ebd0b
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://2f3cfd199a49819cbd129689a840dc3d23ab93aa
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://ebca4a63ce3bfda7b272964a1acc5227218184a4
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 1)
-acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Fútbol', 13:00 - RFEF Coria - Ponferradina
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 13:00 - RFEF Coria - Ponferradina
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 13:00 - RFEF Coria - Ponferradina
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 13:00 - RFEF Coria - Ponferradina
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='F.', 13:00 - LIGA PRIME Quesos El Hidalgo Manzanares - Barça
-acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='F.', 13:00 - LIGA PRIME Quesos El Hidalgo Manzanares - Barça
-acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
-#EXTINF:-1 group-title='F.', 13:00 - LIGA PRIME Quesos El Hidalgo Manzanares - Barça
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='F.', 13:00 - LIGA PRIME Quesos El Hidalgo Manzanares - Barça
-acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
-#EXTINF:-1 group-title='Fútbol', 13:15 - SAUDÍ Al Hazem - Al Nasser
-acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
-#EXTINF:-1 group-title='Fútbol', 13:15 - SAUDÍ Al Hazem - Al Nasser
-acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
-#EXTINF:-1 group-title='Fútbol', 13:15 - SAUDÍ Al Hazem - Al Nasser
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Fútbol', 13:15 - SAUDÍ Al Hazem - Al Nasser
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Fútbol', 13:15 - SAUDÍ Al Hazem - Al Nasser
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Fútbol', 13:15 - SAUDÍ Al Hazem - Al Nasser
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Real Betis - Rayo Vallecano
-acestream://f863873de9f7b2996dde19a0657dd89835af3007
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Real Betis - Rayo Vallecano
-acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Real Betis - Rayo Vallecano
-acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Real Betis - Rayo Vallecano
-acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Real Betis - Rayo Vallecano
-acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Real Betis - Rayo Vallecano
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Real Betis - Rayo Vallecano
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION UD Las Palmas - FC Andorra
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION UD Las Palmas - FC Andorra
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION UD Las Palmas - FC Andorra
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION UD Las Palmas - FC Andorra
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 3
-acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 3
-acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 3
-acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 3
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 group-title='Motos', 15:00 - VALENCIA MotoGP (Sprint)
-acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Motos', 15:00 - VALENCIA MotoGP (Sprint)
-acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Motos', 15:00 - VALENCIA MotoGP (Sprint)
-acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Brentford
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Brentford
-acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Brentford
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Brentford
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Brentford
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Brentford
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Brentford
-acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Leeds United - Coventry City
-acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Leeds United - Coventry City
-acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Leeds United - Coventry City
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Leeds United - Coventry City
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Leeds United - Coventry City
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Leeds United - Coventry City
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Rugby', 16:00 - IBERDROLA Cajasol Sevilla Cocos - Silicius Majadahonda M+ Vamos
-3
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://385abcf801b787eec6ed6624908758bb165c0a55
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://eb4975702ceadca7ed74f8707e17a9f55569dbb9
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://7f9857c45764ef2c7cdfb619b89db3056a57a51f
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://cc108ae39f92c48f6c946763047bd1c9b7b7d889
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://e2b8a4aba2f4ea3dd68992fcdb65c9e62d910b05
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://4955867fad3bc92e5b4c36045699fc277800fb18
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://9c588ac92554746c489bc553773d959f6d2dfd8e
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Málaga - Athletic
-acestream://385abcf801b787eec6ed6624908758bb165c0a55
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION Albacete BP - CD Tenerife
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION Albacete BP - CD Tenerife
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION Albacete BP - CD Tenerife
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION Albacete BP - CD Tenerife
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CD Eldense - Girona FC
-acestream://3a21e651c0bffe810cfc8537065cb81f5ed68a55
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CD Eldense - Girona FC
-acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198
-#EXTINF:-1 group-title='Fútbol', 16:30 - RFEF UD Logroñés - Barakaldo
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 16:30 - RFEF UD Logroñés - Barakaldo
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 16:30 - RFEF UD Logroñés - Barakaldo
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 16:30 - RFEF UD Logroñés - Barakaldo
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://ef9dcc4eaac36a0f608b52a31f8ab237859e071a
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://332d8fdeb9c51385230b8c9448e047ccc4a6355d
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://f828a32d8ea03a3cabd3ce3ebecb249ec111c7e5
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://5d3f582738467aaf213e408601aca5cc13fa9359
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://3692ea4cdda97eb0062ed5d656ebd61f149ebd0b
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://2f3cfd199a49819cbd129689a840dc3d23ab93aa
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://ebca4a63ce3bfda7b272964a1acc5227218184a4
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Rugby', 16:30 - 14 Racing 92 - Section Paloise
-acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Spar Girona - Inversus Gernika Bizkaia
-acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
-#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Spar Girona - Inversus Gernika Bizkaia
-acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
-#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Spar Girona - Inversus Gernika Bizkaia
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Spar Girona - Inversus Gernika Bizkaia
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Spar Girona - Inversus Gernika Bizkaia
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Spar Girona - Inversus Gernika Bizkaia
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Innova TSN Leganés - Celta Femxa Zorka M+ Baloncesto
-2
-#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA ENDESA Meins Avenida - Baxi Ferrol M+
-Baloncesto
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Elche CF - Atlético de Madrid
-acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Elche CF - Atlético de Madrid
-acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Elche CF - Atlético de Madrid
-acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION SD Eibar - Burgos
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION SD Eibar - Burgos
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION SD Eibar - Burgos
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION SD Eibar - Burgos
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Ipswich Town - Aston Villa
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Ipswich Town - Aston Villa
-acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
-#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Ipswich Town - Aston Villa
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Ipswich Town - Aston Villa
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Ipswich Town - Aston Villa
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Ipswich Town - Aston Villa
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Ipswich Town - Aston Villa
-acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
-#EXTINF:-1 group-title='Fútbol', 18:30 - SAUDÍ Al Ahli - Al Taawoun M+ Vamos
-3
-#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Alcorcón - Zaragoza
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Alcorcón - Zaragoza
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Alcorcón - Zaragoza
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Alcorcón - Zaragoza
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='Boxeo', 19:00 - PESADO Agit Kabayel vs Damian Knyba
-acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
-#EXTINF:-1 group-title='Boxeo', 19:00 - PESADO Agit Kabayel vs Damian Knyba
-acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
-#EXTINF:-1 group-title='Boxeo', 19:00 - PESADO Agit Kabayel vs Damian Knyba
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Boxeo', 19:00 - PESADO Agit Kabayel vs Damian Knyba
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Boxeo', 19:00 - PESADO Agit Kabayel vs Damian Knyba
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Boxeo', 19:00 - PESADO Agit Kabayel vs Damian Knyba
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://dc4ccb9e72550bc72be9360aa7d77e337ad11ecc
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://2773b39926d15dd3d9495d94c4050604792d7031
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://37d6f1aabcde81ee6e4873b4db6b7bb8964af8bf
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://5c910d614894635153a7d42de98cc2e4a958a53f
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://24f940fef7e270b6b3ae5d9dc713a80c8345cfba
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://7aa9cc819c6fa781dea6b4de3aa5393258b766d8
-#EXTINF:-1 group-title='Balonmano', 19:00 - ASOBAL Ademar León - Granollers
-acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
-#EXTINF:-1 group-title='Baloncesto', 19:30 - FEMENINA ENDESA Movistar Estudiantes - Mirai Euskotren M+ Baloncesto
-3
-#EXTINF:-1 group-title='Baloncesto', 19:30 - FEMENINA ENDESA Cadí La Seu - Kutxabank Araski M+ Baloncesto
-4
-#EXTINF:-1 group-title='Balonmano', 19:30 - ASOBAL Barcelona - Balonmano Nava
+#EXTINF:-1 group-title='Balonmano', 18:45 - LEAGUE Granollers - Flensburg
 acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
-#EXTINF:-1 group-title='Balonmano', 19:30 - ASOBAL Barcelona - Balonmano Nava
+#EXTINF:-1 group-title='Balonmano', 18:45 - LEAGUE Granollers - Flensburg
 acestream://21bc11d195f5753c396e390c215952d21541d04d
-#EXTINF:-1 group-title='Esquí', 19:30 - DEL MUNDO Copper Mountain (Supergigante Masculino)
-acestream://8522af51ae7189b12effabbb448dcb707195ce1a
-#EXTINF:-1 group-title='Esquí', 19:30 - DEL MUNDO Copper Mountain (Supergigante Masculino)
-acestream://313213b3b99c0f7437f68c8ea5a7b2b6d7b8a153
-#EXTINF:-1 group-title='Esquí', 19:30 - DEL MUNDO Copper Mountain (Supergigante Masculino)
-acestream://48a589dbeab3544662fafd79888aada7d834cfe9
-#EXTINF:-1 group-title='Esquí', 19:30 - DEL MUNDO Copper Mountain (Supergigante Masculino)
-acestream://ef2abf419586d9876370be127ad592dbb41b126a
-#EXTINF:-1 group-title='Esquí', 19:30 - DEL MUNDO Copper Mountain (Supergigante Masculino)
-acestream://a7b42f9d65636d1b1d9316d3e91ebe12b192658c
-#EXTINF:-1 group-title='Esquí', 19:30 - DEL MUNDO Copper Mountain (Supergigante Masculino)
-acestream://0db68ab752b50e6bb257eef22d102c1d29cd92ea
-#EXTINF:-1 group-title='Esquí', 19:30 - DEL MUNDO Copper Mountain (Supergigante Masculino)
-acestream://547ab7146a86d6119c9332c011669544720124e3
-#EXTINF:-1 group-title='Baloncesto', 20:00 - FEMENINA ENDESA Azul Marino Mallorca - Durán Maquinaria Ensino M+ Baloncesto
-2
-#EXTINF:-1 group-title='Fútbol', 20:45 - 1 PSG - Lorient
-TV5MONDE
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Madrid - Deportivo Alavés
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Reus - Racing de Santander
 acestream://f863873de9f7b2996dde19a0657dd89835af3007
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Madrid - Deportivo Alavés
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Reus - Racing de Santander
 acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Madrid - Deportivo Alavés
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Reus - Racing de Santander
 acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Madrid - Deportivo Alavés
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Reus - Racing de Santander
 acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Madrid - Deportivo Alavés
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Reus - Racing de Santander
 acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Madrid - Deportivo Alavés
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Reus - Racing de Santander
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Madrid - Deportivo Alavés
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Reus - Racing de Santander
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Real Valladolid CF - Real Sociedad B
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Real Valladolid CF - Real Sociedad B
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Real Valladolid CF - Real Sociedad B
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Real Valladolid CF - Real Sociedad B
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='Fútbol', 21:00 - LIBERTADORES Palmeiras - Estudiantes de la Plata
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Fútbol', 21:00 - LIBERTADORES Palmeiras - Estudiantes de la Plata
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Fútbol', 21:00 - LIBERTADORES Palmeiras - Estudiantes de la Plata
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Extremadura - Cacereño
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Extremadura - Cacereño
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Extremadura - Cacereño
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Extremadura - Cacereño
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='NBA', 23:00 - REGULAR Washington Wizards - Orlando Magic
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Antequera CF - Levante UD
+acestream://911ad127726234b97658498a8b790fdd7516541d
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Antequera CF - Levante UD
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Antequera CF - Levante UD
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Antequera CF - Levante UD
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title='Fútbol', 20:45 - DE ALEMANIA Bayern Múnich - Hertha Berlin
+Replay
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Extremadura - Real Betis
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Extremadura - Real Betis
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Extremadura - Real Betis
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Extremadura - Real Betis
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Numancia - Athletic Club
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Numancia - Athletic Club
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Numancia - Athletic Club
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Numancia - Athletic Club
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Numancia - Athletic Club
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Numancia - Athletic Club
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Numancia - Athletic Club
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CE Europa - Rayo
+acestream://911ad127726234b97658498a8b790fdd7516541d
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CE Europa - Rayo
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CE Europa - Rayo
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CE Europa - Rayo
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY FC Cartagena - Elche CF
+acestream://7ad14386deef2f45ffe17d30a631dbf79b6a1a87
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY FC Cartagena - Elche CF
+acestream://382b14499e3d76e557d449d2e5bbc4e4bd63bd39
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY FC Cartagena - Elche CF
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Gimnástica Torrelavega - Alavés
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Gimnástica Torrelavega - Alavés
+acestream://1bcee22d5476f2eae9dc2cb24e3685152cf285cb
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Gimnástica Torrelavega - Alavés
+acestream://5ba9368d80d2f87ac1c6d71df4e7e6e26e6911f2
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Gimnástica Torrelavega - Alavés
+acestream://2a6b1fd8a24b23747db1ea534a51457708523602
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Coventry City - Ipswich Town
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Coventry City - Ipswich Town
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Coventry City - Ipswich Town
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Coventry City - Ipswich Town
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Coventry City - Ipswich Town
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Coventry City - Ipswich Town
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Coventry City - Ipswich Town
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Inter - Génova
+acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Inter - Génova
+acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Inter - Génova
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Inter - Génova
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Inter - Génova
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Inter - Génova
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+
+# --- Miércoles2 de Diciembre de 2026 ---
+#EXTINF:-1 group-title='NBA', 02:00 - REGULAR New York Knicks - Chicago Bulls
 acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
-#EXTINF:-1 group-title='NBA', 23:00 - REGULAR Washington Wizards - Orlando Magic
+#EXTINF:-1 group-title='NBA', 02:00 - REGULAR New York Knicks - Chicago Bulls
 acestream://217e5f172d4c704c5eec739fed672a53521e8f98
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Semifinales)
-acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Semifinales)
-acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Semifinales)
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Semifinales)
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Semifinales)
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Padel', 23:00 - PADEL México (Semifinales)
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-
-# --- Domingo29 de Noviembre de 2026 ---
-#EXTINF:-1 group-title='Rugby', 07:35 - SERIES Dubai
-acestream://58a4c880ab18486d914751db32a12760e74b75a4
-#EXTINF:-1 group-title='Rugby', 07:35 - SERIES Dubai
-acestream://37825883ed185365e3194a79207347f6c7bd5ba5
-#EXTINF:-1 group-title='Rugby', 07:35 - SERIES Dubai
-acestream://590a1f4546e3a0d5d419b62b8177b44d6ce0339f
-#EXTINF:-1 group-title='Rugby', 07:35 - SERIES Dubai
-acestream://8b5f9d967384afab226dd759e6e9dfaee9993869
-#EXTINF:-1 group-title='Motos', 11:00 - VALENCIA Moto3 (Ricardo Tormo)
-acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Motos', 11:00 - VALENCIA Moto3 (Ricardo Tormo)
-acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Motos', 11:00 - VALENCIA Moto3 (Ricardo Tormo)
-acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://ef9dcc4eaac36a0f608b52a31f8ab237859e071a
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://332d8fdeb9c51385230b8c9448e047ccc4a6355d
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://f828a32d8ea03a3cabd3ce3ebecb249ec111c7e5
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://5d3f582738467aaf213e408601aca5cc13fa9359
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://3692ea4cdda97eb0062ed5d656ebd61f149ebd0b
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://2f3cfd199a49819cbd129689a840dc3d23ab93aa
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://ebca4a63ce3bfda7b272964a1acc5227218184a4
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Vela', 11:00 - Abu Dabi (Jornada 2)
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
 acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Racing Ferrol - Mérida
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Racing Ferrol - Mérida
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Racing Ferrol - Mérida
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Racing Ferrol - Mérida
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='Motos', 12:15 - VALENCIA Moto2 (Ricardo Tormo)
-acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Motos', 12:15 - VALENCIA Moto2 (Ricardo Tormo)
-acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Motos', 12:15 - VALENCIA Moto2 (Ricardo Tormo)
-acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Baloncesto', 12:15 - FEMENINA ENDESA Casademont Zaragoza - Hozono Global Jairis M+
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Fútbol', 18:00 - DE ALEMANIA Bayer Leverkusen - Leipzig
+Replay
+#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA Kibirkstis - Casademont Zaragoza
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA Kibirkstis - Casademont Zaragoza
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA Kibirkstis - Casademont Zaragoza
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA Rapid - Valencia Basket M+
 Baloncesto
-#EXTINF:-1 group-title='Baloncesto', 12:15 - FEMENINA ENDESA Valencia Basket - Impulso 360 Estepona M+ Baloncesto
-2
-#EXTINF:-1 group-title='H.', 12:30 - OK LIGA Igualada - Liceo
-acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
-#EXTINF:-1 group-title='H.', 12:30 - OK LIGA Igualada - Liceo
-acestream://21bc11d195f5753c396e390c215952d21541d04d
-#EXTINF:-1 group-title='Fútbol', 13:00 - LEAGUE Everton - Liverpool
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 13:00 - LEAGUE Everton - Liverpool
-acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
-#EXTINF:-1 group-title='Fútbol', 13:00 - LEAGUE Everton - Liverpool
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 13:00 - LEAGUE Everton - Liverpool
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 13:00 - LEAGUE Everton - Liverpool
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title='Fútbol', 13:00 - LEAGUE Everton - Liverpool
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 13:00 - LEAGUE Everton - Liverpool
-acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Valencia - Osasuna
-acestream://5091ea94b75ba4b50b078b4102a3d0e158ef59c3
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Valencia - Osasuna
-acestream://c976c7b37964322752db562b4ad65515509c8d36
-#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS Valencia - Osasuna
-acestream://a231b2fa1f7754433efeb8bb8d69d7b9096dcba8
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Granada CF - Ceuta FC
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Granada CF - Ceuta FC
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Granada CF - Ceuta FC
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Granada CF - Ceuta FC
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='Motos', 14:00 - VALENCIA MotoGP (Ricardo Tormo)
+#EXTINF:-1 group-title='Fútbol', 19:00 - EA SPORTS Real Sociedad - Real Madrid
 acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Motos', 14:00 - VALENCIA MotoGP (Ricardo Tormo)
+#EXTINF:-1 group-title='Fútbol', 19:00 - EA SPORTS Real Sociedad - Real Madrid
 acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Motos', 14:00 - VALENCIA MotoGP (Ricardo Tormo)
+#EXTINF:-1 group-title='Fútbol', 19:00 - EA SPORTS Real Sociedad - Real Madrid
 acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 4
-acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 4
-acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 4
-acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
-#EXTINF:-1 group-title='Golf', 14:00 - DE ESPAÑA FEMENINO Jornada 4
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Fulham - Bournemouth
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Fulham - Bournemouth
-acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Fulham - Bournemouth
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Fulham - Bournemouth
-acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Fulham - Bournemouth
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Fulham - Bournemouth
-acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Fulham - Bournemouth
-acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Brighton & Hove Albion - Newcastle
-acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Brighton & Hove Albion - Newcastle
-acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Brighton & Hove Albion - Newcastle
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
+acestream://911ad127726234b97658498a8b790fdd7516541d
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
+acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
+acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
 acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Brighton & Hove Albion - Newcastle
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
 acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Brighton & Hove Albion - Newcastle
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
 acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Brighton & Hove Albion - Newcastle
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
 acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Crystal Palace - Hull City
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
+acestream://d641cd0fca0f467b3130754a091e2f4d22e68eb1
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
+acestream://8a86cd6152154a25ad4b76523160552a40313b28
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
+acestream://4e401fdceebffdf1f09aef954844d09f6c62f460
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
+acestream://e1ccce973c71547a8acda770885cb1c30a9cf3e1
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
 acestream://7e27e46c25d4308d16098d9dc67fcd8736e8c1f0
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Crystal Palace - Hull City
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
 acestream://c015d37d1ead8155b1e7b97e743a1fe9850f0af5
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Crystal Palace - Hull City
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
 acestream://eb884f77ce8815cf1028c4d85e8b092c27ea1693
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Crystal Palace - Hull City
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
 acestream://9ced16b2055c99bf89c26e678e315e1b01d3734c
-#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Crystal Palace - Hull City
+#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
 acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
-#EXTINF:-1 group-title='Fútbol', 15:00 - A Sassuolo - Nápoles
+#EXTINF:-1 group-title='Fútbol', 20:45 - DE ALEMANIA Eintracht Frankfurt - Borussia Dortmund
+Replay
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Sestao River Club - Villarreal CF
+acestream://7ad14386deef2f45ffe17d30a631dbf79b6a1a87
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Sestao River Club - Villarreal CF
+acestream://382b14499e3d76e557d449d2e5bbc4e4bd63bd39
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Sestao River Club - Villarreal CF
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
+acestream://1bcee22d5476f2eae9dc2cb24e3685152cf285cb
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
+acestream://5ba9368d80d2f87ac1c6d71df4e7e6e26e6911f2
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
+acestream://2a6b1fd8a24b23747db1ea534a51457708523602
+#EXTINF:-1 group-title='Fútbol', 21:15 - LEAGUE Brentford - Arsenal
 acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Fútbol', 15:00 - A Sassuolo - Nápoles
+#EXTINF:-1 group-title='Fútbol', 21:15 - LEAGUE Brentford - Arsenal
 acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Fútbol', 15:00 - A Sassuolo - Nápoles
+#EXTINF:-1 group-title='Fútbol', 21:15 - LEAGUE Brentford - Arsenal
 acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Fútbol', 16:00 - RFEF Rayo Majadahonda - Real Madrid Castilla Movistar Primera
-Federacion
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://385abcf801b787eec6ed6624908758bb165c0a55
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://eb4975702ceadca7ed74f8707e17a9f55569dbb9
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://7f9857c45764ef2c7cdfb619b89db3056a57a51f
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://cc108ae39f92c48f6c946763047bd1c9b7b7d889
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://e2b8a4aba2f4ea3dd68992fcdb65c9e62d910b05
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://4955867fad3bc92e5b4c36045699fc277800fb18
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://9c588ac92554746c489bc553773d959f6d2dfd8e
-#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Deportivo - Barcelona
+#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
 acestream://385abcf801b787eec6ed6624908758bb165c0a55
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION RCD Mallorca - CD Castellón
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION RCD Mallorca - CD Castellón
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION RCD Mallorca - CD Castellón
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION RCD Mallorca - CD Castellón
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='Baloncesto', 16:30 - MUNDIAL Georgia - Portugal M+ Baloncesto
-2
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://6422e8bc34282871634c81947be093c04ad1bb29
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://c9c18ae7a9dafba1caae5beb22060f9c92bba553
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://515efd8115482bda8d92aa6df9a882a5e5797494
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://d5cf2dfa4fb4165ce58bf9db815088c28fec7711
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://4bc6f4cb6697c1defc981c0afe1a4c3a62284aee
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://b5f3cc5cd66c98bae9d65df43ecee6c02d18aebd
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://38e9ae1ee0c96d7c6187c9c4cc60ffccb565bdf7
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://3f5b7e2f883fe4b4b973e198d147a513d5c7c32a
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://ed6188dcbb491efeb2092c1a6199226c27f61727
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://bcf9dc38f92e90a71b87bd54b3bac91b76d09a69
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://fd53cfa7055fe458d4f5c0ff59a06cd43723be55
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://b08e158ea3f5c72084f5ff8e3c30ca2e4d1ff6d1
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://d65257bb934b73647374224fd62d836815804be2
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://724f9b252b11064e3f16220717fd52bd3a510b5f
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://d65257bb934b73647374224fd62d836815804be2
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://d719181097d256073844390b3e094fbcb1bceaa4
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://b08e158ea3f5c72084f5ff8e3c30ca2e4d1ff6d1
-#EXTINF:-1 group-title='Fórmula', 17:00 - G.P. QATAR Lusail
-acestream://27d11bbeb3026231d52de16b1fac48da7a099247
-#EXTINF:-1 group-title='Baloncesto', 17:00 - MUNDIAL Turquía - Islandia M+ Baloncesto
-4
-#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Arsenal - Manchester City
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Arsenal - Manchester City
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Arsenal - Manchester City
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Baloncesto', 17:30 - MUNDIAL Ucrania - Montenegro M+ Baloncesto
-3
-#EXTINF:-1 group-title='Rugby', 17:30 - CHAMPIONSHIP Sudáfrica - Francia M+ Vamos
-3
-#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Copper Mountain (Eslalon gigante masculino)
-acestream://8522af51ae7189b12effabbb448dcb707195ce1a
-#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Copper Mountain (Eslalon gigante masculino)
-acestream://313213b3b99c0f7437f68c8ea5a7b2b6d7b8a153
-#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Copper Mountain (Eslalon gigante masculino)
-acestream://48a589dbeab3544662fafd79888aada7d834cfe9
-#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Copper Mountain (Eslalon gigante masculino)
-acestream://ef2abf419586d9876370be127ad592dbb41b126a
-#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Copper Mountain (Eslalon gigante masculino)
-acestream://a7b42f9d65636d1b1d9316d3e91ebe12b192658c
-#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Copper Mountain (Eslalon gigante masculino)
-acestream://0db68ab752b50e6bb257eef22d102c1d29cd92ea
-#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Copper Mountain (Eslalon gigante masculino)
-acestream://547ab7146a86d6119c9332c011669544720124e3
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL España - Grecia
-acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL España - Grecia
-acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL España - Grecia
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL España - Grecia
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL España - Grecia
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL España - Grecia
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Baloncesto', 18:00 - MUNDIAL Bosnia Herzegovina - Lituania M+ Baloncesto
-5
-#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Avilés - Mirandés
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Avilés - Mirandés
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Avilés - Mirandés
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Avilés - Mirandés
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS RC Celta - Villarreal CF
-acestream://f863873de9f7b2996dde19a0657dd89835af3007
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS RC Celta - Villarreal CF
-acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS RC Celta - Villarreal CF
-acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS RC Celta - Villarreal CF
-acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS RC Celta - Villarreal CF
-acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS RC Celta - Villarreal CF
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS RC Celta - Villarreal CF
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Cádiz CF - Córdoba CF
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Cádiz CF - Córdoba CF
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Cádiz CF - Córdoba CF
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Cádiz CF - Córdoba CF
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='NFL', 19:00 - 12 New Orleans Saints - Cincinnati Bengals
-acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
-#EXTINF:-1 group-title='NFL', 19:00 - 12 New Orleans Saints - Cincinnati Bengals
-acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
-#EXTINF:-1 group-title='NFL', 19:00 - 12 New Orleans Saints - Cincinnati Bengals
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='NFL', 19:00 - 12 New Orleans Saints - Cincinnati Bengals
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='NFL', 19:00 - 12 New Orleans Saints - Cincinnati Bengals
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='NFL', 19:00 - 12 New Orleans Saints - Cincinnati Bengals
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Baloncesto', 19:00 - MUNDIAL Serbia - Italia M+ Baloncesto
-2
-#EXTINF:-1 group-title='Fútbol', 19:30 - Borussia Dortmund- Bayer Leverkusen
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Fútbol', 19:30 - Borussia Dortmund- Bayer Leverkusen
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Fútbol', 19:30 - Borussia Dortmund- Bayer Leverkusen
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Fútbol', 20:00 - Coritiba - Flamengo M+ Vamos
-3
-#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Murcia - Sant Andreu
-acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
-#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Murcia - Sant Andreu
-acestream://8677d339ecddd75165c0015025f598b6215974cf
-#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Murcia - Sant Andreu
-acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
-#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Murcia - Sant Andreu
-acestream://b40212c43e96e97542ea00f2129212a054853a57
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://385abcf801b787eec6ed6624908758bb165c0a55
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://eb4975702ceadca7ed74f8707e17a9f55569dbb9
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://7f9857c45764ef2c7cdfb619b89db3056a57a51f
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://cc108ae39f92c48f6c946763047bd1c9b7b7d889
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://e2b8a4aba2f4ea3dd68992fcdb65c9e62d910b05
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://4955867fad3bc92e5b4c36045699fc277800fb18
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://9c588ac92554746c489bc553773d959f6d2dfd8e
-#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Real Sociedad - Sevilla
-acestream://385abcf801b787eec6ed6624908758bb165c0a55
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION UD Almería - Real Sporting
-acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION UD Almería - Real Sporting
-acestream://1f75d92098580443857caa95a719103cb83781b0
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION UD Almería - Real Sporting
-acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
-#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION UD Almería - Real Sporting
-acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
-#EXTINF:-1 group-title='NBA', 22:00 - REGULAR Los Angeles Lakers - Memphis Grizzlies
+
+# --- Jueves3 de Diciembre de 2026 ---
+#EXTINF:-1 group-title='NBA', 01:00 - REGULAR Denver Nuggets - Philadelphia 76ers
 acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
-#EXTINF:-1 group-title='NBA', 22:00 - REGULAR Los Angeles Lakers - Memphis Grizzlies
+#EXTINF:-1 group-title='NBA', 01:00 - REGULAR Denver Nuggets - Philadelphia 76ers
 acestream://217e5f172d4c704c5eec739fed672a53521e8f98
-#EXTINF:-1 group-title='NFL', 22:25 - 12 Arizona Cardinals - Washington Commanders
+#EXTINF:-1 group-title='Fútbol', 01:30 - Cruzeiro - Internacional
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Fútbol', 01:30 - Cruzeiro - Internacional
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Fútbol', 01:30 - Cruzeiro - Internacional
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Fútbol', 01:30 - Santos - Botafogo
+acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
+#EXTINF:-1 group-title='Fútbol', 01:30 - Santos - Botafogo
+acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
+#EXTINF:-1 group-title='Fútbol', 01:30 - Santos - Botafogo
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Fútbol', 01:30 - Santos - Botafogo
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Fútbol', 01:30 - Santos - Botafogo
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Fútbol', 01:30 - Santos - Botafogo
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://ef9dcc4eaac36a0f608b52a31f8ab237859e071a
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://332d8fdeb9c51385230b8c9448e047ccc4a6355d
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://f828a32d8ea03a3cabd3ce3ebecb249ec111c7e5
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://5d3f582738467aaf213e408601aca5cc13fa9359
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://3692ea4cdda97eb0062ed5d656ebd61f149ebd0b
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://2f3cfd199a49819cbd129689a840dc3d23ab93aa
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://ebca4a63ce3bfda7b272964a1acc5227218184a4
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Fútbol', 17:00 - SUB-17 España - Irlanda
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Fútbol', 17:00 - SUB-17 España - Irlanda
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Fútbol', 17:00 - SUB-17 España - Irlanda
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Fútbol', 17:00 - SUB-17 España - Irlanda
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Fútbol', 18:30 - SAUDÍ Al Hilal - Dyriyah M+ Vamos
+3
+#EXTINF:-1 group-title='Baloncesto', 18:30 - Efes - Valencia Basket
+acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
+#EXTINF:-1 group-title='Baloncesto', 18:30 - Efes - Valencia Basket
+acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
+#EXTINF:-1 group-title='Baloncesto', 18:30 - Efes - Valencia Basket
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Baloncesto', 18:30 - Efes - Valencia Basket
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Baloncesto', 18:30 - Efes - Valencia Basket
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Baloncesto', 18:30 - Efes - Valencia Basket
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Atlético Paso - Sevilla
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Atlético Paso - Sevilla
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Atlético Paso - Sevilla
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Real Ávila CF - Getafe CF
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Real Ávila CF - Getafe CF
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Real Ávila CF - Getafe CF
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Real Ávila CF - Getafe CF
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Real Ávila CF - Getafe CF
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Real Ávila CF - Getafe CF
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Real Ávila CF - Getafe CF
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Balonmano', 19:00 - FEMENINO Dinamarca - España
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Balonmano', 19:00 - FEMENINO Dinamarca - España
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Balonmano', 19:00 - FEMENINO Dinamarca - España
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Balonmano', 19:00 - FEMENINO Dinamarca - España
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Baloncesto', 20:45 - Real Madrid - FC Barcelona
+acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
+#EXTINF:-1 group-title='Baloncesto', 20:45 - Real Madrid - FC Barcelona
+acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
+#EXTINF:-1 group-title='Baloncesto', 20:45 - Real Madrid - FC Barcelona
+acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
+#EXTINF:-1 group-title='Balonmano', 20:45 - DE CAMPEONES Sporting Portugal - Barcelona
+acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
+#EXTINF:-1 group-title='Balonmano', 20:45 - DE CAMPEONES Sporting Portugal - Barcelona
+acestream://21bc11d195f5753c396e390c215952d21541d04d
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
+acestream://911ad127726234b97658498a8b790fdd7516541d
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CD Coria - Málaga CF
+acestream://7ad14386deef2f45ffe17d30a631dbf79b6a1a87
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CD Coria - Málaga CF
+acestream://382b14499e3d76e557d449d2e5bbc4e4bd63bd39
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CD Coria - Málaga CF
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Zaragoza - Burgos CF
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Zaragoza - Burgos CF
+acestream://1bcee22d5476f2eae9dc2cb24e3685152cf285cb
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Zaragoza - Burgos CF
+acestream://5ba9368d80d2f87ac1c6d71df4e7e6e26e6911f2
+#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Zaragoza - Burgos CF
+acestream://2a6b1fd8a24b23747db1ea534a51457708523602
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Tottenham - Fulham
 acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='NFL', 22:25 - 12 Arizona Cardinals - Washington Commanders
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Tottenham - Fulham
 acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
-#EXTINF:-1 group-title='NFL', 22:25 - 12 Arizona Cardinals - Washington Commanders
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Tottenham - Fulham
 acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='NFL', 22:25 - 12 Arizona Cardinals - Washington Commanders
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Tottenham - Fulham
 acestream://dddff67edfa7061f643ec5ae0be110169850363d
-#EXTINF:-1 group-title='NFL', 22:25 - 12 Arizona Cardinals - Washington Commanders
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Tottenham - Fulham
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title='NFL', 22:25 - 12 Arizona Cardinals - Washington Commanders
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Tottenham - Fulham
 acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
-#EXTINF:-1 group-title='NFL', 22:25 - 12 Arizona Cardinals - Washington Commanders
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Tottenham - Fulham
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Juventus - Sassuolo
+acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Juventus - Sassuolo
+acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Juventus - Sassuolo
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Juventus - Sassuolo
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Juventus - Sassuolo
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Fútbol', 21:00 - DE ITALIA Juventus - Sassuolo
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Baloncesto', 21:00 - Baskonia - Maccabi Tel Aviv M+ Baloncesto
+2
+
+# --- Viernes4 de Diciembre de 2026 ---
+#EXTINF:-1 group-title='NBA', 01:30 - REGULAR Miami Heat - Washington Wizards
+acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
+#EXTINF:-1 group-title='NBA', 01:30 - REGULAR Miami Heat - Washington Wizards
+acestream://217e5f172d4c704c5eec739fed672a53521e8f98
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Kansas City Chiefs - Los Angeles Rams
+acestream://8b081c8afbd9beafc8c5fbf0115eb36eadb07a35
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Kansas City Chiefs - Los Angeles Rams
+acestream://fb2dd566824658eeab27aae19a01c09430f1a97d
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Kansas City Chiefs - Los Angeles Rams
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Kansas City Chiefs - Los Angeles Rams
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Kansas City Chiefs - Los Angeles Rams
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='NFL', 02:15 - 12 Kansas City Chiefs - Los Angeles Rams
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Padel', 10:00 - FIP FINALS Tarragona (Cuartos de Final)
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Padel', 10:00 - FIP FINALS Tarragona (Cuartos de Final)
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Padel', 10:00 - FIP FINALS Tarragona (Cuartos de Final)
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Fútbol', 13:00 - DEL REY Sorteo Dieciseisavos de Final
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Fútbol', 13:00 - DEL REY Sorteo Dieciseisavos de Final
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Fútbol', 13:00 - DEL REY Sorteo Dieciseisavos de Final
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Fútbol', 13:00 - DEL REY Sorteo Dieciseisavos de Final
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Fútbol', 16:15 - SAUDÍ Al Ahli - Al Faysaly
+acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
+#EXTINF:-1 group-title='Fútbol', 16:15 - SAUDÍ Al Ahli - Al Faysaly
+acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
+#EXTINF:-1 group-title='Fútbol', 16:15 - SAUDÍ Al Ahli - Al Faysaly
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Fútbol', 16:15 - SAUDÍ Al Ahli - Al Faysaly
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Fútbol', 16:15 - SAUDÍ Al Ahli - Al Faysaly
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Fútbol', 16:15 - SAUDÍ Al Ahli - Al Faysaly
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Fútbol', 18:30 - SAUDÍ Al Nasser - Al Qadsiyah
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Fútbol', 18:30 - SAUDÍ Al Nasser - Al Qadsiyah
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Fútbol', 18:30 - SAUDÍ Al Nasser - Al Qadsiyah
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Baloncesto', 18:30 - U Bàsquet Girona - Real Madrid
+acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
+#EXTINF:-1 group-title='Baloncesto', 18:30 - U Bàsquet Girona - Real Madrid
+acestream://217e5f172d4c704c5eec739fed672a53521e8f98
+#EXTINF:-1 group-title='Baloncesto', 19:45 - U Bilbao Basket - UCAM Murcia
+acestream://965b249321adbf3a1459f94c17f624022889fb8d
+#EXTINF:-1 group-title='Baloncesto', 20:00 - U Fundación CB Canarias - Basket Zaragoza
+acestream://f4db7197aa4b9487014ba348fca3f78121ac2cae
+#EXTINF:-1 group-title='Boxeo', 20:00 - SUPERLIGERO Adam Azim vs Gabriel Valenzuela
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Boxeo', 20:00 - SUPERLIGERO Adam Azim vs Gabriel Valenzuela
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='Boxeo', 20:00 - SUPERLIGERO Adam Azim vs Gabriel Valenzuela
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Boxeo', 20:00 - SUPERLIGERO Adam Azim vs Gabriel Valenzuela
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Boxeo', 20:00 - SUPERLIGERO Adam Azim vs Gabriel Valenzuela
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='Boxeo', 20:00 - SUPERLIGERO Adam Azim vs Gabriel Valenzuela
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Boxeo', 20:00 - SUPERLIGERO Adam Azim vs Gabriel Valenzuela
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='F.', 20:30 - LIGA DE CAMPEONES Barcelona - Olmissum
+acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
+#EXTINF:-1 group-title='F.', 20:30 - LIGA DE CAMPEONES Barcelona - Olmissum
+acestream://21bc11d195f5753c396e390c215952d21541d04d
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Villarreal B - Alcorcón
+acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Villarreal B - Alcorcón
+acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Villarreal B - Alcorcón
+acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Villarreal B - Alcorcón
+acestream://b40212c43e96e97542ea00f2129212a054853a57
+
+# --- Sábado5 de Diciembre de 2026 ---
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://d448a45840bfd60678abb2a45dd6044c9c8d11f8
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://e9ce6e62ff97f1da7f10fd449a3c8e8ee90b253d
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://84aed52c5deb78f58595d88250e7a2bd04dfd810
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://f4d9011721fad5098febbe4d7c078a582e176a01
+#EXTINF:-1 group-title='F.', 10:00 - PRIMERA IBERDROLA Nueces de Ronda Atlético Torcal - LBTL Futsal Alcantarilla
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='F.', 10:00 - PRIMERA IBERDROLA Nueces de Ronda Atlético Torcal - LBTL Futsal Alcantarilla
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='F.', 10:00 - PRIMERA IBERDROLA Nueces de Ronda Atlético Torcal - LBTL Futsal Alcantarilla
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='F.', 10:00 - PRIMERA IBERDROLA Nueces de Ronda Atlético Torcal - LBTL Futsal Alcantarilla
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Semifinales)
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Semifinales)
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Semifinales)
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Baloncesto', 12:00 - U Valencia Basket - Barcelona
+acestream://965b249321adbf3a1459f94c17f624022889fb8d
+#EXTINF:-1 group-title='Baloncesto', 13:00 - U Joventut - Obradoiro
+acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
+#EXTINF:-1 group-title='Baloncesto', 13:00 - U Joventut - Obradoiro
+acestream://217e5f172d4c704c5eec739fed672a53521e8f98
+#EXTINF:-1 group-title='Fútbol', 13:30 - LEAGUE Chelsea - Liverpool
+acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
+#EXTINF:-1 group-title='Fútbol', 13:30 - LEAGUE Chelsea - Liverpool
+acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
+#EXTINF:-1 group-title='Fútbol', 13:30 - LEAGUE Chelsea - Liverpool
+acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS R. Racing Club - RC Deportivo
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS R. Racing Club - RC Deportivo
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS R. Racing Club - RC Deportivo
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS R. Racing Club - RC Deportivo
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS R. Racing Club - RC Deportivo
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS R. Racing Club - RC Deportivo
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS R. Racing Club - RC Deportivo
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Real Sociedad B - CD Leganés
+acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
+#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Real Sociedad B - CD Leganés
+acestream://1f75d92098580443857caa95a719103cb83781b0
+#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Real Sociedad B - CD Leganés
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION Real Sociedad B - CD Leganés
+acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
+#EXTINF:-1 group-title='F.', 14:30 - LIGA PRIME FUTSAL Noia Portus Apostoli - Quesos El Hidalgo Manzanares
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='F.', 14:30 - LIGA PRIME FUTSAL Noia Portus Apostoli - Quesos El Hidalgo Manzanares
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='F.', 14:30 - LIGA PRIME FUTSAL Noia Portus Apostoli - Quesos El Hidalgo Manzanares
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='F.', 14:30 - LIGA PRIME FUTSAL Noia Portus Apostoli - Quesos El Hidalgo Manzanares
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Coventry City
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Coventry City
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Coventry City
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Coventry City
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Coventry City
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Coventry City
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Manchester United - Coventry City
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Bournemouth - Hull City
+acestream://d641cd0fca0f467b3130754a091e2f4d22e68eb1
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Bournemouth - Hull City
+acestream://8a86cd6152154a25ad4b76523160552a40313b28
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Bournemouth - Hull City
+acestream://4e401fdceebffdf1f09aef954844d09f6c62f460
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Bournemouth - Hull City
+acestream://e1ccce973c71547a8acda770885cb1c30a9cf3e1
+#EXTINF:-1 group-title='Fútbol', 16:00 - LEAGUE Bournemouth - Hull City
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 group-title='Rugby', 16:00 - Harlequins - Leciester Tigers
+acestream://6b15368775693c33c49fab02e7900c1976a5da90
+#EXTINF:-1 group-title='Rugby', 16:00 - Harlequins - Leciester Tigers
+acestream://8cd8fd69c6755ec452e9e74b33a0d1a653452191
+#EXTINF:-1 group-title='Rugby', 16:00 - Harlequins - Leciester Tigers
+acestream://3774d8feab016ca766b35ea8488e7514ca30e0ee
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Rayo Vallecano - Levante UD
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Rayo Vallecano - Levante UD
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Rayo Vallecano - Levante UD
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Rayo Vallecano - Levante UD
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Rayo Vallecano - Levante UD
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Rayo Vallecano - Levante UD
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Rayo Vallecano - Levante UD
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CE Sabadell - SD Eibar
+acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CE Sabadell - SD Eibar
+acestream://1f75d92098580443857caa95a719103cb83781b0
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CE Sabadell - SD Eibar
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CE Sabadell - SD Eibar
+acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
+#EXTINF:-1 group-title='Baloncesto', 16:30 - FEMENINA ENDESA Celta Femxa Zorka - Azul Marino Mallorca M+ Baloncesto
+2
+#EXTINF:-1 group-title='Balonmano', 16:30 - FEMENINO España - Grecia
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Balonmano', 16:30 - FEMENINO España - Grecia
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Balonmano', 16:30 - FEMENINO España - Grecia
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Balonmano', 16:30 - FEMENINO España - Grecia
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Meins Avenida - Innova TSN Leganés
+acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
+#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Meins Avenida - Innova TSN Leganés
+acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
+#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Meins Avenida - Innova TSN Leganés
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Meins Avenida - Innova TSN Leganés
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Meins Avenida - Innova TSN Leganés
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Baloncesto', 17:00 - FEMENINA ENDESA Meins Avenida - Innova TSN Leganés
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Fútbol', 18:00 - A Frosinone - Inter
+acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
+#EXTINF:-1 group-title='Fútbol', 18:00 - A Frosinone - Inter
+acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
+#EXTINF:-1 group-title='Fútbol', 18:00 - A Frosinone - Inter
+acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
+#EXTINF:-1 group-title='Baloncesto', 18:00 - ENDESA iLERNA Lleida - La Laguna Tenerife
+acestream://f4db7197aa4b9487014ba348fca3f78121ac2cae
+#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA ENDESA Mirai Euskotren - Kutzabank Araski M+ Baloncesto
+4
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://dc4ccb9e72550bc72be9360aa7d77e337ad11ecc
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://2773b39926d15dd3d9495d94c4050604792d7031
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://37d6f1aabcde81ee6e4873b4db6b7bb8964af8bf
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://5c910d614894635153a7d42de98cc2e4a958a53f
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://24f940fef7e270b6b3ae5d9dc713a80c8345cfba
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://7aa9cc819c6fa781dea6b4de3aa5393258b766d8
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Ademar León - Puente Genil
+acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Barcelona - Atlétic Valladolid
+acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
+#EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Barcelona - Atlétic Valladolid
+acestream://21bc11d195f5753c396e390c215952d21541d04d
+#EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
+acestream://8522af51ae7189b12effabbb448dcb707195ce1a
+#EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
+acestream://313213b3b99c0f7437f68c8ea5a7b2b6d7b8a153
+#EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
+acestream://48a589dbeab3544662fafd79888aada7d834cfe9
+#EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
+acestream://ef2abf419586d9876370be127ad592dbb41b126a
+#EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
+acestream://a7b42f9d65636d1b1d9316d3e91ebe12b192658c
+#EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
+acestream://0db68ab752b50e6bb257eef22d102c1d29cd92ea
+#EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
+acestream://547ab7146a86d6119c9332c011669544720124e3
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Villarreal CF - Real Sociedad
+acestream://911ad127726234b97658498a8b790fdd7516541d
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Villarreal CF - Real Sociedad
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Villarreal CF - Real Sociedad
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Villarreal CF - Real Sociedad
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION FC Andorra - Real Oviedo
+acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION FC Andorra - Real Oviedo
+acestream://1f75d92098580443857caa95a719103cb83781b0
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION FC Andorra - Real Oviedo
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION FC Andorra - Real Oviedo
+acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
+#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA ENDESA Baxi Ferrol - Movistar Estudiantes M+ Baloncesto
+3
+#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Cultural - Racing Ferrol
+acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Cultural - Racing Ferrol
+acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Cultural - Racing Ferrol
+acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+#EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Cultural - Racing Ferrol
+acestream://b40212c43e96e97542ea00f2129212a054853a57
+#EXTINF:-1 group-title='Baloncesto', 19:00 - FEMENINA ENDESA Inversus Gernika Bizkaia - Valencia Basket M+ Baloncesto
+2
+#EXTINF:-1 group-title='Baloncesto', 19:00 - FEMENINA ENDESA Impulso 360 Estepona - Cadí La Seu M+ Baloncesto
+5
+#EXTINF:-1 group-title='Baloncesto', 19:30 - ENDESA Monbus Obradoiro - Surne Bilbao
+acestream://965b249321adbf3a1459f94c17f624022889fb8d
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://dc4ccb9e72550bc72be9360aa7d77e337ad11ecc
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://2773b39926d15dd3d9495d94c4050604792d7031
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://37d6f1aabcde81ee6e4873b4db6b7bb8964af8bf
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://5c910d614894635153a7d42de98cc2e4a958a53f
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://24f940fef7e270b6b3ae5d9dc713a80c8345cfba
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://6176281b9c46a5621a0e88524f8dc621f173b8e0
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://7aa9cc819c6fa781dea6b4de3aa5393258b766d8
+#EXTINF:-1 group-title='Balonmano', 20:00 - ASOBAL La Rioja - Bidasoa
+acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
+#EXTINF:-1 group-title='Fútbol', 20:45 - 1 París FC - Le Mans
+TV5MONDE
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS FC Barcelona - RC Celta
+acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS FC Barcelona - RC Celta
+acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS FC Barcelona - RC Celta
+acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION CD Tenerife - CD Eldense
+acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION CD Tenerife - CD Eldense
+acestream://1f75d92098580443857caa95a719103cb83781b0
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION CD Tenerife - CD Eldense
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION CD Tenerife - CD Eldense
+acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brentford - Manchester City
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brentford - Manchester City
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brentford - Manchester City
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brentford - Manchester City
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brentford - Manchester City
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brentford - Manchester City
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 21:00 - LEAGUE Brentford - Manchester City
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Cartagena - Hércules
+acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Cartagena - Hércules
+acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Cartagena - Hércules
+acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+#EXTINF:-1 group-title='Fútbol', 21:00 - RFEF Cartagena - Hércules
+acestream://b40212c43e96e97542ea00f2129212a054853a57
+#EXTINF:-1 group-title='Baloncesto', 21:00 - ENDESA Basket Zaragoza - Breogán
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Baloncesto', 21:00 - ENDESA Basket Zaragoza - Breogán
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Baloncesto', 21:00 - ENDESA Basket Zaragoza - Breogán
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+
+# --- Domingo6 de Diciembre de 2026 ---
+#EXTINF:-1 group-title='Atletismo', 08:00 - VALENCIA Trinidad Alfonso
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Atletismo', 08:00 - VALENCIA Trinidad Alfonso
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Atletismo', 08:00 - VALENCIA Trinidad Alfonso
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://d448a45840bfd60678abb2a45dd6044c9c8d11f8
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://e9ce6e62ff97f1da7f10fd449a3c8e8ee90b253d
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://84aed52c5deb78f58595d88250e7a2bd04dfd810
+#EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
+acestream://f4d9011721fad5098febbe4d7c078a582e176a01
+#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Real Madrid Castilla - Jaén
+acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Real Madrid Castilla - Jaén
+acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Real Madrid Castilla - Jaén
+acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+#EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Real Madrid Castilla - Jaén
+acestream://b40212c43e96e97542ea00f2129212a054853a57
+#EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Finales)
+acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
+#EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Finales)
+acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
+#EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Finales)
+acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Baloncesto', 12:00 - ENDESA FIATC Girona - Barça
+acestream://965b249321adbf3a1459f94c17f624022889fb8d
+#EXTINF:-1 group-title='Baloncesto', 12:00 - ENDESA Kids&Us Manresa - Leyma Coruña
+acestream://f4db7197aa4b9487014ba348fca3f78121ac2cae
+#EXTINF:-1 group-title='Baloncesto', 12:00 - FEMENINA ENDESA Hozono Global Jairis - Durán Maquinaria Ensino M+ Baloncesto
+2
+#EXTINF:-1 group-title='Baloncesto', 12:15 - FEMENINA ENDESA Casademont Zaragoza - Spar Girona M+
+Baloncesto
+#EXTINF:-1 group-title='Baloncesto', 12:30 - ENDESA Real Madrid - MoraBanc Andorra
+acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
+#EXTINF:-1 group-title='Baloncesto', 12:30 - ENDESA Real Madrid - MoraBanc Andorra
+acestream://217e5f172d4c704c5eec739fed672a53521e8f98
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS CA Osasuna - Elche CF
+acestream://911ad127726234b97658498a8b790fdd7516541d
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS CA Osasuna - Elche CF
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS CA Osasuna - Elche CF
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+#EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS CA Osasuna - Elche CF
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title='Fútbol', 14:00 - HYPERMOTION RC Celta Fortuna - RCD Mallorca
+Replay
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://6422e8bc34282871634c81947be093c04ad1bb29
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://c9c18ae7a9dafba1caae5beb22060f9c92bba553
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://515efd8115482bda8d92aa6df9a882a5e5797494
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://d5cf2dfa4fb4165ce58bf9db815088c28fec7711
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://4bc6f4cb6697c1defc981c0afe1a4c3a62284aee
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://b5f3cc5cd66c98bae9d65df43ecee6c02d18aebd
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://38e9ae1ee0c96d7c6187c9c4cc60ffccb565bdf7
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://3f5b7e2f883fe4b4b973e198d147a513d5c7c32a
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://ed6188dcbb491efeb2092c1a6199226c27f61727
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://bcf9dc38f92e90a71b87bd54b3bac91b76d09a69
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://fd53cfa7055fe458d4f5c0ff59a06cd43723be55
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://b08e158ea3f5c72084f5ff8e3c30ca2e4d1ff6d1
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://724f9b252b11064e3f16220717fd52bd3a510b5f
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://d719181097d256073844390b3e094fbcb1bceaa4
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://b08e158ea3f5c72084f5ff8e3c30ca2e4d1ff6d1
+#EXTINF:-1 group-title='Fórmula', 14:00 - G.P. ABU DABI Yas Marina
+acestream://27d11bbeb3026231d52de16b1fac48da7a099247
+#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Everton - Fulham
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Everton - Fulham
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Everton - Fulham
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Everton - Fulham
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Everton - Fulham
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Everton - Fulham
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 15:00 - LEAGUE Everton - Fulham
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Fútbol', 15:30 - Schalke- Borussia Dortmund
+acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
+#EXTINF:-1 group-title='Fútbol', 15:30 - Schalke- Borussia Dortmund
+acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
+#EXTINF:-1 group-title='Fútbol', 15:30 - Schalke- Borussia Dortmund
+acestream://43004e955731cd3afcc34d24e5178d4b427bff37
+#EXTINF:-1 group-title='Fútbol', 15:30 - Schalke- Borussia Dortmund
+acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
+#EXTINF:-1 group-title='Fútbol', 15:30 - Schalke- Borussia Dortmund
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 group-title='Fútbol', 15:30 - Schalke- Borussia Dortmund
+acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Fútbol', 16:00 - RFEF Ponferradina - UD Logroñés
+acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 group-title='Fútbol', 16:00 - RFEF Ponferradina - UD Logroñés
+acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 group-title='Fútbol', 16:00 - RFEF Ponferradina - UD Logroñés
+acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+#EXTINF:-1 group-title='Fútbol', 16:00 - RFEF Ponferradina - UD Logroñés
+acestream://b40212c43e96e97542ea00f2129212a054853a57
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Athletic Club - Real Madrid
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Athletic Club - Real Madrid
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Athletic Club - Real Madrid
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Athletic Club - Real Madrid
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Athletic Club - Real Madrid
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Athletic Club - Real Madrid
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 16:15 - EA SPORTS Athletic Club - Real Madrid
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CD Castellón - UD Almería
+acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CD Castellón - UD Almería
+acestream://1f75d92098580443857caa95a719103cb83781b0
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CD Castellón - UD Almería
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 group-title='Fútbol', 16:15 - HYPERMOTION CD Castellón - UD Almería
+acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
+#EXTINF:-1 group-title='Baloncesto', 17:00 - ENDESA Recoletas Salud - ASISA Joventut
+acestream://f4db7197aa4b9487014ba348fca3f78121ac2cae
+#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
+acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
+acestream://8522af51ae7189b12effabbb448dcb707195ce1a
+#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
+acestream://313213b3b99c0f7437f68c8ea5a7b2b6d7b8a153
+#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
+acestream://48a589dbeab3544662fafd79888aada7d834cfe9
+#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
+acestream://ef2abf419586d9876370be127ad592dbb41b126a
+#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
+acestream://a7b42f9d65636d1b1d9316d3e91ebe12b192658c
+#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
+acestream://0db68ab752b50e6bb257eef22d102c1d29cd92ea
+#EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
+acestream://547ab7146a86d6119c9332c011669544720124e3
+#EXTINF:-1 group-title='Baloncesto', 18:00 - ENDESA Kosner Baskonia - UCAM Murcia
+acestream://965b249321adbf3a1459f94c17f624022889fb8d
+#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Huesca - Murcia
+acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Huesca - Murcia
+acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Huesca - Murcia
+acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+#EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Huesca - Murcia
+acestream://b40212c43e96e97542ea00f2129212a054853a57
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Getafe CF - Valencia CF
+acestream://911ad127726234b97658498a8b790fdd7516541d
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Getafe CF - Valencia CF
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Getafe CF - Valencia CF
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+#EXTINF:-1 group-title='Fútbol', 18:30 - EA SPORTS Getafe CF - Valencia CF
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Real Sporting - Granada CF
+acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Real Sporting - Granada CF
+acestream://1f75d92098580443857caa95a719103cb83781b0
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Real Sporting - Granada CF
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Real Sporting - Granada CF
+acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Ceuta FC - Albacete BP
+acestream://3a21e651c0bffe810cfc8537065cb81f5ed68a55
+#EXTINF:-1 group-title='Fútbol', 18:30 - HYPERMOTION Ceuta FC - Albacete BP
+acestream://e63fbcafbfc9bcb7e1cffa1d2eea97cc77f7a198
+#EXTINF:-1 group-title='Baloncesto', 19:00 - ENDESA Unicaja - Valencia Basket
+acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
+#EXTINF:-1 group-title='Baloncesto', 19:00 - ENDESA Unicaja - Valencia Basket
+acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
+#EXTINF:-1 group-title='Baloncesto', 19:00 - ENDESA Unicaja - Valencia Basket
+acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
+#EXTINF:-1 group-title='NFL', 19:00 - 13 Cincinnati Bengals - Cleveland Browns
+acestream://d641cd0fca0f467b3130754a091e2f4d22e68eb1
+#EXTINF:-1 group-title='NFL', 19:00 - 13 Cincinnati Bengals - Cleveland Browns
+acestream://8a86cd6152154a25ad4b76523160552a40313b28
+#EXTINF:-1 group-title='NFL', 19:00 - 13 Cincinnati Bengals - Cleveland Browns
+acestream://4e401fdceebffdf1f09aef954844d09f6c62f460
+#EXTINF:-1 group-title='NFL', 19:00 - 13 Cincinnati Bengals - Cleveland Browns
+acestream://e1ccce973c71547a8acda770885cb1c30a9cf3e1
+#EXTINF:-1 group-title='NFL', 19:00 - 13 Cincinnati Bengals - Cleveland Browns
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Pontevedra - Unionistas
+acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
+#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Pontevedra - Unionistas
+acestream://8677d339ecddd75165c0015025f598b6215974cf
+#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Pontevedra - Unionistas
+acestream://599a2fda91aa55703e2c5a51562d9dbf5d3d31d9
+#EXTINF:-1 group-title='Fútbol', 20:30 - RFEF Pontevedra - Unionistas
+acestream://b40212c43e96e97542ea00f2129212a054853a57
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Atlético de Madrid - Real Betis
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Atlético de Madrid - Real Betis
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Atlético de Madrid - Real Betis
+acestream://5ad75216a63a31fef23ddc3532edc66c2fc0936c
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Atlético de Madrid - Real Betis
+acestream://a64e02a6d914f098cbe1b724ff4f7aef83419a4a
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Atlético de Madrid - Real Betis
+acestream://3ce95bc9d6fc63676d828bb2cfc7a1f1854fd259
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Atlético de Madrid - Real Betis
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Atlético de Madrid - Real Betis
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Girona FC - Real Valladolid CF
+acestream://2c54a4def58f41fc0d2163450a63f12955b656aa
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Girona FC - Real Valladolid CF
+acestream://1f75d92098580443857caa95a719103cb83781b0
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Girona FC - Real Valladolid CF
+acestream://e4cbd1a425120b1f44b523a55bd1a98c31cad9fe
+#EXTINF:-1 group-title='Fútbol', 21:00 - HYPERMOTION Girona FC - Real Valladolid CF
+acestream://4636ed75106cb00e9c70cc2029edf0a4df7ad73f
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://ef9dcc4eaac36a0f608b52a31f8ab237859e071a
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://332d8fdeb9c51385230b8c9448e047ccc4a6355d
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://f828a32d8ea03a3cabd3ce3ebecb249ec111c7e5
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://5d3f582738467aaf213e408601aca5cc13fa9359
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://3692ea4cdda97eb0062ed5d656ebd61f149ebd0b
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://2f3cfd199a49819cbd129689a840dc3d23ab93aa
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://ebca4a63ce3bfda7b272964a1acc5227218184a4
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Rugby', 21:00 - 14 Toulon - Bordeaux-Bègles
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='NFL', 22:25 - 13 New England Patriots - Buffalo Bills
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='NFL', 22:25 - 13 New England Patriots - Buffalo Bills
+acestream://a116ce3ff95c41c60e987e2b1aa247007f707884
+#EXTINF:-1 group-title='NFL', 22:25 - 13 New England Patriots - Buffalo Bills
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='NFL', 22:25 - 13 New England Patriots - Buffalo Bills
+acestream://dddff67edfa7061f643ec5ae0be110169850363d
+#EXTINF:-1 group-title='NFL', 22:25 - 13 New England Patriots - Buffalo Bills
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 group-title='NFL', 22:25 - 13 New England Patriots - Buffalo Bills
+acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
+#EXTINF:-1 group-title='NFL', 22:25 - 13 New England Patriots - Buffalo Bills
 acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
 
 
 # FUENTE EXTERNA: https://raw.githubusercontent.com/Icastresana/lista1/refs/heads/main/eventos.m3u
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 14:00 Youth League - Fase Liga Arsenal Academy - B. Dortmund Academy
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:00 Youth League - Fase Liga Real Madrid Academy - PSV Academy
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:00 Youth League - Fase Liga Real Madrid Academy - PSV Academy
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:00 Youth League - Fase Liga Real Madrid Academy - PSV Academy
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Yjyrpmh/ball.png", 16:00 Davis Cup Finals - 1/4 de Final República Checa - Canadá
-acestream://3afe1af18f8ff78e9946856911b00c67477052b5
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:30 Youth League - Fase Liga Honduras - Colombia
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
+acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
+acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:00 Euroliga - Liga Regular Besiktas JK Istanbul - Paris Basketball
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://7f50e06f715720e944cce35fa90b6b7a8db04b2e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://fcd7621df513f600652b4813d5d8fd1daed60058
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
+acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
+acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:30 Premier -  Francia - Uganda
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:00 Copa de Alemania - 1/8 de final Stuttgart - Dynamo Dresden
 acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://fc5089d8e1519872fdf951779ccbca913acc9bce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://36dfc36084b2138d3451c4700b462ac1094d693d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:30 Euroliga - Liga Regular Valencia Basket - Panathinaikos BC
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:30 Euroliga - Liga Regular Valencia Basket - Panathinaikos BC
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:45 Euroliga - Liga Regular ASVEL Lyon-Villeurbanne - AX Olimpia Milano
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://7f50e06f715720e944cce35fa90b6b7a8db04b2e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://42464375d3070ef1cbba2e7b2106bf8c80037076
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
 acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Feyenoord - FC Porto
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Feyenoord - FC Porto
-acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga RB Leipzig - Lens
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga RB Leipzig - Lens
-acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga RB Leipzig - Lens
-acestream://897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Slovan Bratislava - Real Betis
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
+acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Gimnástica Torrelavega - Alavés
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda FC Cartagena - Elche
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
 acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Slovan Bratislava - Real Betis
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://fc5089d8e1519872fdf951779ccbca913acc9bce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 22:00 Serie A Brasil -  Chapecoense - Palmeiras
-acestream://7bd9eb646507e01086eb535511f378a75b8bea63
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 02:00 NBA - Liga Regular Washington Wizards - Boston Celtics
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 02:00 NBA - Liga Regular Washington Wizards - Boston Celtics
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 04:00 NBA - Liga Regular Denver Nuggets - Dallas Mavericks
-acestream://edb507e38394d614c9ff55805c9d354ae13210bc
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 04:00 NBA - Liga Regular Denver Nuggets - Dallas Mavericks
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
 
 
 # FUENTE EXTERNA: http://bit.ly/eventospeticiones
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 14:00 Youth League - Fase Liga Arsenal Academy - B. Dortmund Academy
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:00 Youth League - Fase Liga Real Madrid Academy - PSV Academy
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:00 Youth League - Fase Liga Real Madrid Academy - PSV Academy
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:00 Youth League - Fase Liga Real Madrid Academy - PSV Academy
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Yjyrpmh/ball.png", 16:00 Davis Cup Finals - 1/4 de Final República Checa - Canadá
-acestream://3afe1af18f8ff78e9946856911b00c67477052b5
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:30 Youth League - Fase Liga Honduras - Colombia
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
+acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
+acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:00 Euroliga - Liga Regular Besiktas JK Istanbul - Paris Basketball
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://7f50e06f715720e944cce35fa90b6b7a8db04b2e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
-acestream://fcd7621df513f600652b4813d5d8fd1daed60058
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Galatasaray - Aston Villa
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
+acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
+acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:30 Premier -  Francia - Uganda
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:00 Copa de Alemania - 1/8 de final Stuttgart - Dynamo Dresden
 acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://fc5089d8e1519872fdf951779ccbca913acc9bce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://36dfc36084b2138d3451c4700b462ac1094d693d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:45 Champions - Fase Liga Bodø/Glimt - LASK Linz
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:30 Euroliga - Liga Regular Valencia Basket - Panathinaikos BC
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:30 Euroliga - Liga Regular Valencia Basket - Panathinaikos BC
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:45 Euroliga - Liga Regular ASVEL Lyon-Villeurbanne - AX Olimpia Milano
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://90f7941c6bf7ca4b18084a1dca7bc15b9b179373
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://7f50e06f715720e944cce35fa90b6b7a8db04b2e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Arsenal - Borussia Dortmund
-acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://42464375d3070ef1cbba2e7b2106bf8c80037076
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Manchester City - Napoli
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
-acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Real Madrid - PSV Eindhoven
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
 acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Feyenoord - FC Porto
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Feyenoord - FC Porto
-acestream://062d160d570b01bcb2b3fb033a0ae5977bbb9beb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga RB Leipzig - Lens
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga RB Leipzig - Lens
-acestream://9732997a3f8e243f8a4b2bb780892909b32f9990
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga RB Leipzig - Lens
-acestream://897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Slovan Bratislava - Real Betis
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
+acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Gimnástica Torrelavega - Alavés
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda FC Cartagena - Elche
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
 acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Slovan Bratislava - Real Betis
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://57c6c8afe4ec1f7bd652c0ed0e6170c18826aa8a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://fc5089d8e1519872fdf951779ccbca913acc9bce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Champions - Fase Liga Como 1907 - AEK FC
-acestream://d317a003e8047da2c36a2a2bb2289578c9a3b79c
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 22:00 Serie A Brasil -  Chapecoense - Palmeiras
-acestream://7bd9eb646507e01086eb535511f378a75b8bea63
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 02:00 NBA - Liga Regular Washington Wizards - Boston Celtics
-acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 02:00 NBA - Liga Regular Washington Wizards - Boston Celtics
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 04:00 NBA - Liga Regular Denver Nuggets - Dallas Mavericks
-acestream://edb507e38394d614c9ff55805c9d354ae13210bc
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 04:00 NBA - Liga Regular Denver Nuggets - Dallas Mavericks
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
