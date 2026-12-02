@@ -1,115 +1,5 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml, https://raw.githubusercontent.com/Icastresana/lista1/refs/heads/main/epg.xml"
 
-# --- Miércoles2 de Diciembre de 2026 ---
-#EXTINF:-1 group-title='NBA', 02:00 - REGULAR New York Knicks - Chicago Bulls
-acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
-#EXTINF:-1 group-title='NBA', 02:00 - REGULAR New York Knicks - Chicago Bulls
-acestream://217e5f172d4c704c5eec739fed672a53521e8f98
-#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
-acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
-#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
-acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
-#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
-acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
-#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
-acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
-#EXTINF:-1 group-title='Fútbol', 18:00 - DE ALEMANIA Bayer Leverkusen - Leipzig
-Replay
-#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA Kibirkstis - Casademont Zaragoza
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA Kibirkstis - Casademont Zaragoza
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Baloncesto', 18:00 - FEMENINA Kibirkstis - Casademont Zaragoza
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA Rapid - Valencia Basket M+
-Baloncesto
-#EXTINF:-1 group-title='Fútbol', 19:00 - EA SPORTS Real Sociedad - Real Madrid
-acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
-#EXTINF:-1 group-title='Fútbol', 19:00 - EA SPORTS Real Sociedad - Real Madrid
-acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
-#EXTINF:-1 group-title='Fútbol', 19:00 - EA SPORTS Real Sociedad - Real Madrid
-acestream://8c67cdb5ba81976662c3a67984a9545d9cfb0f70
-#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
-acestream://911ad127726234b97658498a8b790fdd7516541d
-#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
-acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
-#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
-acestream://51b363b1c4d42724e05240ad068ad219df8042ec
-#EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Club Portugalete - RC Deportivo
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
-acestream://0cd11c1f51b84ebe9954496b3ef9b6aeccf7307c
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
-acestream://13a16a0630ae87bd97d6ba4165963c201c9a2e9c
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
-acestream://43004e955731cd3afcc34d24e5178d4b427bff37
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
-acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Manchester City - Leeds
-acestream://2f9211669499f413dab1a490198afab2a9b4b57c
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
-acestream://d641cd0fca0f467b3130754a091e2f4d22e68eb1
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
-acestream://8a86cd6152154a25ad4b76523160552a40313b28
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
-acestream://4e401fdceebffdf1f09aef954844d09f6c62f460
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
-acestream://e1ccce973c71547a8acda770885cb1c30a9cf3e1
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Liverpool - Sunderland
-acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
-acestream://7e27e46c25d4308d16098d9dc67fcd8736e8c1f0
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
-acestream://c015d37d1ead8155b1e7b97e743a1fe9850f0af5
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
-acestream://eb884f77ce8815cf1028c4d85e8b092c27ea1693
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
-acestream://9ced16b2055c99bf89c26e678e315e1b01d3734c
-#EXTINF:-1 group-title='Fútbol', 20:30 - LEAGUE Chelsea - Crystal Palace
-acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
-#EXTINF:-1 group-title='Fútbol', 20:45 - DE ALEMANIA Eintracht Frankfurt - Borussia Dortmund
-Replay
-#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Sestao River Club - Villarreal CF
-acestream://7ad14386deef2f45ffe17d30a631dbf79b6a1a87
-#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Sestao River Club - Villarreal CF
-acestream://382b14499e3d76e557d449d2e5bbc4e4bd63bd39
-#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Sestao River Club - Villarreal CF
-acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
-acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
-#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
-acestream://1bcee22d5476f2eae9dc2cb24e3685152cf285cb
-#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
-acestream://5ba9368d80d2f87ac1c6d71df4e7e6e26e6911f2
-#EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Arosa SC - RC Celta de Vigo
-acestream://2a6b1fd8a24b23747db1ea534a51457708523602
-#EXTINF:-1 group-title='Fútbol', 21:15 - LEAGUE Brentford - Arsenal
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Fútbol', 21:15 - LEAGUE Brentford - Arsenal
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Fútbol', 21:15 - LEAGUE Brentford - Arsenal
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://385abcf801b787eec6ed6624908758bb165c0a55
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://eb4975702ceadca7ed74f8707e17a9f55569dbb9
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://7f9857c45764ef2c7cdfb619b89db3056a57a51f
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://cc108ae39f92c48f6c946763047bd1c9b7b7d889
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://e2b8a4aba2f4ea3dd68992fcdb65c9e62d910b05
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://4955867fad3bc92e5b4c36045699fc277800fb18
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://9c588ac92554746c489bc553773d959f6d2dfd8e
-#EXTINF:-1 group-title='Fútbol', 21:30 - EA SPORTS Barcelona - Atlético de Madrid
-acestream://385abcf801b787eec6ed6624908758bb165c0a55
-
 # --- Jueves3 de Diciembre de 2026 ---
 #EXTINF:-1 group-title='NBA', 01:00 - REGULAR Denver Nuggets - Philadelphia 76ers
 acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
@@ -151,6 +41,14 @@ acestream://ebca4a63ce3bfda7b272964a1acc5227218184a4
 acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
 #EXTINF:-1 group-title='Padel', 09:00 - FIP FINALS Tarragona (Octavos de Final)
 acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Fútbol', 17:00 - SUB-17 España - Irlanda
 acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
 #EXTINF:-1 group-title='Fútbol', 17:00 - SUB-17 España - Irlanda
@@ -173,6 +71,14 @@ acestream://f12038c7fe603ed93fa9475d60692dd95bb7b17f
 acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
 #EXTINF:-1 group-title='Baloncesto', 18:30 - Efes - Valencia Basket
 acestream://2f9211669499f413dab1a490198afab2a9b4b57c
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 1
+acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 1
+acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 1
+acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 1
+acestream://872608e734992db636eb79426802cd08f4029afb
 #EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Atlético Paso - Sevilla
 acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
 #EXTINF:-1 group-title='Fútbol', 19:00 - DEL REY Atlético Paso - Sevilla
@@ -226,13 +132,13 @@ acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 #EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY Real Jaén CF - Valencia CF
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
 #EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
-acestream://911ad127726234b97658498a8b790fdd7516541d
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
 #EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
-acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
 #EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
-acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
 #EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY SD Amorebieta - CA Osasuna
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CD Coria - Málaga CF
 acestream://7ad14386deef2f45ffe17d30a631dbf79b6a1a87
 #EXTINF:-1 group-title='Fútbol', 21:00 - DEL REY CD Coria - Málaga CF
@@ -329,6 +235,14 @@ acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
 acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
 #EXTINF:-1 group-title='Baloncesto', 18:30 - U Bàsquet Girona - Real Madrid
 acestream://217e5f172d4c704c5eec739fed672a53521e8f98
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 2
+acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 2
+acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 2
+acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
+#EXTINF:-1 group-title='Golf', 18:30 - WORLD CHALLENGE Jornada 2
+acestream://872608e734992db636eb79426802cd08f4029afb
 #EXTINF:-1 group-title='Baloncesto', 19:45 - U Bilbao Basket - UCAM Murcia
 acestream://965b249321adbf3a1459f94c17f624022889fb8d
 #EXTINF:-1 group-title='Baloncesto', 20:00 - U Fundación CB Canarias - Basket Zaragoza
@@ -351,6 +265,14 @@ acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
 acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
 #EXTINF:-1 group-title='F.', 20:30 - LIGA DE CAMPEONES Barcelona - Olmissum
 acestream://21bc11d195f5753c396e390c215952d21541d04d
+#EXTINF:-1 group-title='Fútbol', 21:00 - FEMENINO España - Venezuela
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Fútbol', 21:00 - FEMENINO España - Venezuela
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Fútbol', 21:00 - FEMENINO España - Venezuela
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Fútbol', 21:00 - FEMENINO España - Venezuela
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
 acestream://f863873de9f7b2996dde19a0657dd89835af3007
 #EXTINF:-1 group-title='Fútbol', 21:00 - EA SPORTS Deportivo Alavés - RCD Espanyol
@@ -543,6 +465,14 @@ acestream://ac675c82d6dfd4a201532c18b42e48dacb7c32c6
 acestream://8f59ce96e4c902ba2f5193af07546d7ff17fc3bc
 #EXTINF:-1 group-title='Balonmano', 18:00 - ASOBAL Barcelona - Atlétic Valladolid
 acestream://21bc11d195f5753c396e390c215952d21541d04d
+#EXTINF:-1 group-title='Golf', 18:00 - WORLD CHALLENGE Jornada 3
+acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
+#EXTINF:-1 group-title='Golf', 18:00 - WORLD CHALLENGE Jornada 3
+acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
+#EXTINF:-1 group-title='Golf', 18:00 - WORLD CHALLENGE Jornada 3
+acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
+#EXTINF:-1 group-title='Golf', 18:00 - WORLD CHALLENGE Jornada 3
+acestream://872608e734992db636eb79426802cd08f4029afb
 #EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
 acestream://8522af51ae7189b12effabbb448dcb707195ce1a
 #EXTINF:-1 group-title='Esquí', 18:15 - DEL MUNDO Beaver Creek (Supergigante)
@@ -829,6 +759,14 @@ acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
 #EXTINF:-1 group-title='Fútbol', 17:30 - LEAGUE Tottenham - Arsenal
 acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
+#EXTINF:-1 group-title='Golf', 17:30 - WORLD CHALLENGE Jornada 4
+acestream://8546cff89e4ee8bf3ad31cf6457c3bc2c4341031
+#EXTINF:-1 group-title='Golf', 17:30 - WORLD CHALLENGE Jornada 4
+acestream://9be118a64eb603b5eb62be6cf27631d3891b5174
+#EXTINF:-1 group-title='Golf', 17:30 - WORLD CHALLENGE Jornada 4
+acestream://9ed46050217ee6ed8236a64b72d7992f7b3b37f2
+#EXTINF:-1 group-title='Golf', 17:30 - WORLD CHALLENGE Jornada 4
+acestream://872608e734992db636eb79426802cd08f4029afb
 #EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
 acestream://8522af51ae7189b12effabbb448dcb707195ce1a
 #EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
@@ -955,139 +893,211 @@ acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
 
 # FUENTE EXTERNA: https://raw.githubusercontent.com/Icastresana/lista1/refs/heads/main/eventos.m3u
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
-acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
-acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 14:00 Campeonato del Reino Unido -  Día 5 - 2ª ronda
 acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 14:00 Campeonato del Reino Unido -  Día 5 - 2ª ronda
 acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
-acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
-acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:30 Premier -  Francia - Uganda
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:00 Copa de Alemania - 1/8 de final Stuttgart - Dynamo Dresden
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
-acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
-acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:00 Copa de Alemania - 1/8 de final Bayer Leverkusen - RB Leipzig
 acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:00 Euroliga Fem - Liga Regular Kibirkstis Vilnius - Casademont Zaragoza
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:00 Euroliga Fem - Liga Regular Kibirkstis Vilnius - Casademont Zaragoza
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Gimnástica Torrelavega - Alavés
-acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda FC Cartagena - Elche
-acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
+acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
-acestream://b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Portugalete - Deportivo
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Manchester City - Leeds Utd
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Manchester City - Leeds Utd
+acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Liverpool - Sunderland
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Liverpool - Sunderland
+acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Chelsea - Crystal Palace
+acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final Eintracht Frankfurt - Borussia Dortmund
+acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Sestao River - Villarreal
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Arosa SC - Celta
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Como 1907 - US Cremonese
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Newcastle - Manchester Utd.
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Newcastle - Manchester Utd.
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://45ee8e08bb341a56b2ed36da327e2e9fee54d13e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://f43ef903dc750610978b47df47a0cb389413fe61
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 22:00 Australian Open -  Jornada 1
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 22:00 Australian Open -  Jornada 1
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Santos - Botafogo
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 1
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 1
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 09:00 Tarragona Open -  1/8 de final - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 09:00 Tarragona Open -  1/8 de final - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
 
 
 # FUENTE EXTERNA: http://bit.ly/eventospeticiones
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
-acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 10:00 MotoGP - Test de pretemporada Sesión 1
-acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 14:00 Campeonato del Reino Unido -  Día 5 - 2ª ronda
 acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 14:00 Campeonato del Reino Unido -  Día 4 - 1ª ronda
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 14:00 Campeonato del Reino Unido -  Día 5 - 2ª ronda
 acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
-acestream://30bfcdcc472367415184132bf9d8f46a0a4e8b32
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dKpncpk/bike.png", 14:30 MotoGP - Test de pretemporada Sesión 2
-acestream://2a05a020dfe97aaa0665bb7551022868b2a88b36
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:30 Premier -  Francia - Uganda
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:00 Copa de Alemania - 1/8 de final Stuttgart - Dynamo Dresden
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Antequera - Levante
-acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Reus FC Reddis - Racing Santander
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final FC Bayern - Hertha Berlin
-acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Coventry City - Ipswich Town
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:00 Copa de Alemania - 1/8 de final Bayer Leverkusen - RB Leipzig
 acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:00 Euroliga Fem - Liga Regular Kibirkstis Vilnius - Casademont Zaragoza
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:00 Euroliga Fem - Liga Regular Kibirkstis Vilnius - Casademont Zaragoza
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Numancia - Athletic Club
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Gimnástica Torrelavega - Alavés
-acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda FC Cartagena - Elche
-acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CE Europa - Rayo Vallecano
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Extremadura - Real Betis
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
+acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
-acestream://b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia -  Inter Milan - Genoa
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Primera -  Real Sociedad - Real Madrid
 acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Portugalete - Deportivo
+acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Manchester City - Leeds Utd
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Manchester City - Leeds Utd
+acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Liverpool - Sunderland
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Liverpool - Sunderland
+acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Premier -  Chelsea - Crystal Palace
+acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Copa de Alemania - 1/8 de final Eintracht Frankfurt - Borussia Dortmund
+acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Sestao River - Villarreal
+acestream://571ce113b9d600a145766443d7417eccab2e1846
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Arosa SC - Celta
+acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Como 1907 - US Cremonese
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Newcastle - Manchester Utd.
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Newcastle - Manchester Utd.
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Premier -  Brentford - Arsenal
+acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://45ee8e08bb341a56b2ed36da327e2e9fee54d13e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://f43ef903dc750610978b47df47a0cb389413fe61
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:30 Primera -  FC Barcelona - At. Madrid
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 22:00 Australian Open -  Jornada 1
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 22:00 Australian Open -  Jornada 1
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Cruzeiro - Internacional
+acestream://b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 01:30 Serie A Brasil -  Santos - Botafogo
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 1
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 1
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 09:00 Tarragona Open -  1/8 de final - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 09:00 Tarragona Open -  1/8 de final - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
