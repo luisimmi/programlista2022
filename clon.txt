@@ -137,6 +137,14 @@ acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
 acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
 #EXTINF:-1 group-title='F.', 10:00 - PRIMERA IBERDROLA Nueces de Ronda Atlético Torcal - LBTL Futsal Alcantarilla
 acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Natación', 12:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Semifinales)
 acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
 #EXTINF:-1 group-title='Padel', 12:00 - FIP FINALS Tarragona (Semifinales)
@@ -363,8 +371,14 @@ acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 acestream://f9c6a0e04cb062098571c6cbaa6fa4b60cc7e0cb
 #EXTINF:-1 group-title='Fútbol', 18:30 - LEAGUE Nottingham Forest - Brighton & Hove Albion
 acestream://78124d96a1a4601e7910f50e36a16e35efcfb398
-#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA ENDESA Baxi Ferrol - Movistar Estudiantes M+ Baloncesto
-3
+#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA ENDESA Baxi Ferrol - Movistar Estudiantes
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA ENDESA Baxi Ferrol - Movistar Estudiantes
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA ENDESA Baxi Ferrol - Movistar Estudiantes
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Baloncesto', 18:30 - FEMENINA ENDESA Baxi Ferrol - Movistar Estudiantes
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Cultural - Racing Ferrol
 acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
 #EXTINF:-1 group-title='Fútbol', 18:45 - RFEF Cultural - Racing Ferrol
@@ -453,12 +467,14 @@ acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
 acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
 
 # --- Domingo6 de Diciembre de 2026 ---
-#EXTINF:-1 group-title='Atletismo', 08:00 - VALENCIA Trinidad Alfonso
-acestream://8686522bd5d0b123cbc94ad4a12f2d3a18492479
-#EXTINF:-1 group-title='Atletismo', 08:00 - VALENCIA Trinidad Alfonso
-acestream://7e4f6eb38e0d5ef52b7f8b96eb80c1d8c87dad16
-#EXTINF:-1 group-title='Atletismo', 08:00 - VALENCIA Trinidad Alfonso
-acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
+#EXTINF:-1 group-title='Atletismo', 08:10 - VALENCIA Trinidad Alfonso
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Atletismo', 08:10 - VALENCIA Trinidad Alfonso
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Atletismo', 08:10 - VALENCIA Trinidad Alfonso
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Atletismo', 08:10 - VALENCIA Trinidad Alfonso
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
 acestream://d448a45840bfd60678abb2a45dd6044c9c8d11f8
 #EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
@@ -467,6 +483,14 @@ acestream://e9ce6e62ff97f1da7f10fd449a3c8e8ee90b253d
 acestream://84aed52c5deb78f58595d88250e7a2bd04dfd810
 #EXTINF:-1 group-title='Rugby', 09:20 - SERIES Ciudad del Cabo
 acestream://f4d9011721fad5098febbe4d7c078a582e176a01
+#EXTINF:-1 group-title='Natación', 11:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Natación', 11:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Natación', 11:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Natación', 11:00 - DEL MUNDO PISCINA CORTA Pekín (Sesión Vespertina)
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Real Madrid Castilla - Jaén
 acestream://c1ee6e1e0ef5928d8261f855c417de21794f437d
 #EXTINF:-1 group-title='Fútbol', 12:00 - RFEF Real Madrid Castilla - Jaén
@@ -493,6 +517,14 @@ Baloncesto
 acestream://a5f2161b0cabe910dc866b5abc6efe5d8f41fd7f
 #EXTINF:-1 group-title='Baloncesto', 12:30 - ENDESA Real Madrid - MoraBanc Andorra
 acestream://217e5f172d4c704c5eec739fed672a53521e8f98
+#EXTINF:-1 group-title='Balonmano', 13:30 - ASOBAL Tubos Aranda Villa de Aranda - Frigoríficos del Morrazo
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Balonmano', 13:30 - ASOBAL Tubos Aranda Villa de Aranda - Frigoríficos del Morrazo
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Balonmano', 13:30 - ASOBAL Tubos Aranda Villa de Aranda - Frigoríficos del Morrazo
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Balonmano', 13:30 - ASOBAL Tubos Aranda Villa de Aranda - Frigoríficos del Morrazo
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS CA Osasuna - Elche CF
 acestream://911ad127726234b97658498a8b790fdd7516541d
 #EXTINF:-1 group-title='Fútbol', 14:00 - EA SPORTS CA Osasuna - Elche CF
@@ -651,6 +683,14 @@ acestream://a7b42f9d65636d1b1d9316d3e91ebe12b192658c
 acestream://0db68ab752b50e6bb257eef22d102c1d29cd92ea
 #EXTINF:-1 group-title='Esquí', 17:45 - DEL MUNDO Beaver Creek (Eslalon Gigante)
 acestream://547ab7146a86d6119c9332c011669544720124e3
+#EXTINF:-1 group-title='Fútbol', 18:00 - CLASIFICACIÓN EUROCOPA 2028 Belfast
+acestream://77cf022557c56cdf8d8115f50e61f846ad72ee05
+#EXTINF:-1 group-title='Fútbol', 18:00 - CLASIFICACIÓN EUROCOPA 2028 Belfast
+acestream://b35b3eb8e22365bf3469efd6d1f3b82618a6e18a
+#EXTINF:-1 group-title='Fútbol', 18:00 - CLASIFICACIÓN EUROCOPA 2028 Belfast
+acestream://3b50a1dca0977e3761d016edd79314ab797f74f6
+#EXTINF:-1 group-title='Fútbol', 18:00 - CLASIFICACIÓN EUROCOPA 2028 Belfast
+acestream://b0d1489c9f3239349665ad5ab423363f2b02e5ae
 #EXTINF:-1 group-title='Baloncesto', 18:00 - ENDESA Kosner Baskonia - UCAM Murcia
 acestream://965b249321adbf3a1459f94c17f624022889fb8d
 #EXTINF:-1 group-title='Fútbol', 18:15 - RFEF Huesca - Murcia
@@ -781,231 +821,291 @@ acestream://ad5ca6e24f87f47a9c3c5bc10c7e8e5af46767fc
 
 # FUENTE EXTERNA: https://raw.githubusercontent.com/Icastresana/lista1/refs/heads/main/eventos.m3u
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:00 Tarragona Open -  1/8 de final - FIP Finals
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 10:00 Nedbank Golf Challenge -  Jornada 2
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 10:00 Nedbank Golf Challenge -  Jornada 2
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
 acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:00 Tarragona Open -  1/8 de final - FIP Finals
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 10:30 Euroliga - Liga Regular Libres 1
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 10:30 Euroliga - Liga Regular Libres 1
+acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 10:30 Euroliga - Liga Regular Libres 1
+acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:45 Miami Open -  Trampolín normal - Día 1
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:45 Miami Open -  Trampolín normal - Día 1
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:25 Miami Open -  Esprín (7,5km)
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:25 Miami Open -  Esprín (7,5km)
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 12:00 Euroliga - Liga Regular Clasificación
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 12:00 Euroliga - Liga Regular Clasificación
+acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 12:00 Euroliga - Liga Regular Clasificación
+acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
 acestream://af393f93814d03160d48d2730759593b7bea5b47
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 12:30 Nedbank Golf Challenge -  Jornada 1
-acestream://1735ff3141fa3820090fad58dc548a1390accae9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 12:30 Nedbank Golf Challenge -  Jornada 1
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Día 6 - 2ª ronda
-acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Día 6 - 2ª ronda
-acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 17:00 Premier -  España - República Irlanda
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Hilal - Al Draih
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:30 Euroliga - Liga Regular Anadolu Efes Istanbul - Valencia Basket
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:30 Euroliga - Liga Regular Anadolu Efes Istanbul - Valencia Basket
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 1
-acestream://1735ff3141fa3820090fad58dc548a1390accae9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 1
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:45 CUPRA FIP Finals Tarragona -  Descenso - Día 1
-acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:45 CUPRA FIP Finals Tarragona -  Descenso - Día 1
-acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 19:00 EHF Europeo Femenino - Fase de Clasificación Dinamarca - España
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:45 Euroliga - Liga Regular Real Madrid Baloncesto - Barça Basket
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Campeonato del Mundo -  10km salida por intervalos estilo clásico
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Campeonato del Mundo -  10km salida por intervalos estilo clásico
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 13:00 Copa -  Sorteo 3ª Ronda
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Tottenham - Fulham
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Tottenham - Fulham
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Tottenham - Fulham
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Zaragoza - Burgos CF
-acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Amorebieta - Osasuna
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Amorebieta - Osasuna
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 13:00 Copa -  Sorteo 3ª Ronda
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Amorebieta - Osasuna
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Coria - Málaga
-acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Juventus - Sassuolo
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Juventus - Sassuolo
-acestream://b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Juventus - Sassuolo
-acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 KNVB Beker -  Ajax - Den Bosch
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 2
-acestream://1735ff3141fa3820090fad58dc548a1390accae9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 2
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 02:15 NFL - Liga Regular Los Angeles Rams - Kansas City Chiefs
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 02:15 NFL - Liga Regular Los Angeles Rams - Kansas City Chiefs
-acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:15 NFL - Liga Regular 10km salida por intervalos estilo clásico
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:40 Miami Open -  5km Gundersen
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:40 Miami Open -  5km Gundersen
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 14:00 Euroliga - Liga Regular Libres 2
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 14:00 Euroliga - Liga Regular Libres 2
+acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 14:00 Euroliga - Liga Regular Libres 2
+acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Cuartos de final
 acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:15 NFL - Liga Regular 10km salida por intervalos estilo clásico
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Cuartos de final
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:10 Miami Open -  Esprín (10km)
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:10 Miami Open -  Esprín (10km)
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 16:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 16:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:15 Saudi Pro League -  Al Ahli - Al Faisaly FC
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Nassr - Al Qadisiya
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Nassr - Al Qadisiya
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Nassr - Al Qadisiya
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 2
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 2
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Miami Open -  Descenso - Día 2
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Miami Open -  Descenso - Día 2
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qs3RtQR/boxing-gloves.png", 20:00 Velada - Peso Superligero A. Azim - G. Valenzuela
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Bundesliga -  FC Bayern - Paderborn 07
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Amistoso Femenino -  España - Venezuela
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 1RFEF - Grupo 2 Villarreal B - Alcorcón
+acestream://6adb885bc4b91164c17bcf99375b68c41abe6ac1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Liga portuguesa -  Sporting CP - Marítimo
+acestream://b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 3
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 3
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:25 NCAA -  5km Salida en masa
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:25 NCAA -  5km Salida en masa
 acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
 
 
 # FUENTE EXTERNA: http://bit.ly/eventospeticiones
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:00 Tarragona Open -  1/8 de final - FIP Finals
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 10:00 Nedbank Golf Challenge -  Jornada 2
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 10:00 Nedbank Golf Challenge -  Jornada 2
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
 acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:00 Tarragona Open -  1/8 de final - FIP Finals
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 10:30 Euroliga - Liga Regular Libres 1
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 10:30 Euroliga - Liga Regular Libres 1
+acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 10:30 Euroliga - Liga Regular Libres 1
+acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:45 Miami Open -  Trampolín normal - Día 1
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 10:45 Miami Open -  Trampolín normal - Día 1
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:25 Miami Open -  Esprín (7,5km)
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 11:25 Miami Open -  Esprín (7,5km)
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 12:00 Euroliga - Liga Regular Clasificación
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 12:00 Euroliga - Liga Regular Clasificación
+acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 12:00 Euroliga - Liga Regular Clasificación
+acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Tarragona Open -  1/4 de final masculino - FIP Finals
 acestream://af393f93814d03160d48d2730759593b7bea5b47
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Campeonato del Mundo -  Sesión Vespertina - Pekín - Piscina corta
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 12:30 Nedbank Golf Challenge -  Jornada 1
-acestream://1735ff3141fa3820090fad58dc548a1390accae9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 12:30 Nedbank Golf Challenge -  Jornada 1
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Día 6 - 2ª ronda
-acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Día 6 - 2ª ronda
-acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 17:00 Premier -  España - República Irlanda
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 17:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Hilal - Al Draih
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:30 Euroliga - Liga Regular Anadolu Efes Istanbul - Valencia Basket
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 18:30 Euroliga - Liga Regular Anadolu Efes Istanbul - Valencia Basket
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 1
-acestream://1735ff3141fa3820090fad58dc548a1390accae9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 1
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:45 CUPRA FIP Finals Tarragona -  Descenso - Día 1
-acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:45 CUPRA FIP Finals Tarragona -  Descenso - Día 1
-acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda Real Ávila - Getafe
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://86262568aa72b956b06ac67b1c310a32248a0e98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 19:00 Copa - 2ª Ronda CD Atlético Paso - Sevilla FC
-acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-logo="https://i.ibb.co/5cV48dM/handball.png", 19:00 EHF Europeo Femenino - Fase de Clasificación Dinamarca - España
-acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Tarragona Open -  1/8 de final - FIP Finals
-acestream://af393f93814d03160d48d2730759593b7bea5b47
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kmrq8QQ/basketball.png", 20:45 Euroliga - Liga Regular Real Madrid Baloncesto - Barça Basket
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Campeonato del Mundo -  10km salida por intervalos estilo clásico
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 12:00 Campeonato del Mundo -  10km salida por intervalos estilo clásico
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 13:00 Copa -  Sorteo 3ª Ronda
 acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Tottenham - Fulham
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Tottenham - Fulham
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Premier -  Tottenham - Fulham
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Zaragoza - Burgos CF
-acestream://22178d72e0f255dedd7e56f9474fea879289a6f1
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Amorebieta - Osasuna
-acestream://b8eb9c9868d487402569bba2d97a8af113d033fe
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Amorebieta - Osasuna
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 13:00 Copa -  Sorteo 3ª Ronda
 acestream://4048be88f84250719e864868e537612f389df48e
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Amorebieta - Osasuna
-acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://7108ad98920a87cc7dc857748e69a5d725890b98
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda Real Jaén - Valencia CF
-acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Copa - 2ª Ronda CD Coria - Málaga
-acestream://571ce113b9d600a145766443d7417eccab2e1846
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Juventus - Sassuolo
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Juventus - Sassuolo
-acestream://b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Coppa Italia - 1/8 de final Juventus - Sassuolo
-acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 KNVB Beker -  Ajax - Den Bosch
-acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 2
-acestream://1735ff3141fa3820090fad58dc548a1390accae9
-#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 2
-acestream://872608e734992db636eb79426802cd08f4029afb
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 02:15 NFL - Liga Regular Los Angeles Rams - Kansas City Chiefs
-acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 02:15 NFL - Liga Regular Los Angeles Rams - Kansas City Chiefs
-acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:15 NFL - Liga Regular 10km salida por intervalos estilo clásico
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:40 Miami Open -  5km Gundersen
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 13:40 Miami Open -  5km Gundersen
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 14:00 Euroliga - Liga Regular Libres 2
+acestream://d65257bb934b73647374224fd62d836815804be2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 14:00 Euroliga - Liga Regular Libres 2
+acestream://c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19
+#EXTINF:-1 tvg-logo="https://i.ibb.co/FwVCsyW/sport-car.png", 14:00 Euroliga - Liga Regular Libres 2
+acestream://ee4646aae30d862e0d9d453998a344a60aaa7cde
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Cuartos de final
 acestream://62a5750be4d2218b1064f83afaac4770fd92350d
-#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:15 NFL - Liga Regular 10km salida por intervalos estilo clásico
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:00 Campeonato del Reino Unido -  Cuartos de final
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:10 Miami Open -  Esprín (10km)
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 14:10 Miami Open -  Esprín (10km)
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 15:35 Miami Open -  Trampolín largo - Día 1
+acestream://12a4595f177744ff0d7312c411db81893bc78727
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 16:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 16:00 Tarragona Open -  1/4 de final femenino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 16:15 Saudi Pro League -  Al Ahli - Al Faisaly FC
+acestream://338b5de78b0b40a6f9ca3cc0cf9be93341b9ceea
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://acb510858f34c3c6fd5f79395b031abd6885c2b3
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 18:00 Tarragona Open -  1/4 de final masculino - FIP Finals
+acestream://af393f93814d03160d48d2730759593b7bea5b47
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Nassr - Al Qadisiya
+acestream://f35418bcdbdf47c2d88adef411e9ed15cb2ccc38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Nassr - Al Qadisiya
+acestream://86262568aa72b956b06ac67b1c310a32248a0e98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 18:30 Saudi Pro League -  Al Nassr - Al Qadisiya
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 2
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 18:30 Hero World Challenge -  Jornada 2
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Miami Open -  Descenso - Día 2
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ryfyhF1/padel.png", 19:00 Miami Open -  Descenso - Día 2
+acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qs3RtQR/boxing-gloves.png", 20:00 Velada - Peso Superligero A. Azim - G. Valenzuela
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:30 Bundesliga -  FC Bayern - Paderborn 07
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 20:45 Primera -  Bologna - AS Roma
+acestream://14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://cc9b7f5fe416069a2110da0909b0f915043c468b
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://7108ad98920a87cc7dc857748e69a5d725890b98
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://0b5f802f2de6488b4023d0f05195486e19d81ed7
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Primera -  Alavés - Espanyol
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 Amistoso Femenino -  España - Venezuela
+acestream://4048be88f84250719e864868e537612f389df48e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:00 1RFEF - Grupo 2 Villarreal B - Alcorcón
+acestream://6adb885bc4b91164c17bcf99375b68c41abe6ac1
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2vhFM7h/soccer-ball-variant.png", 21:15 Liga portuguesa -  Sporting CP - Marítimo
+acestream://b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 3
+acestream://1735ff3141fa3820090fad58dc548a1390accae9
+#EXTINF:-1 tvg-logo="https://i.ibb.co/gVt4bNf/golf.png", 02:00 Australian Open -  Jornada 3
+acestream://872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:25 NCAA -  5km Salida en masa
+acestream://62a5750be4d2218b1064f83afaac4770fd92350d
+#EXTINF:-1 tvg-logo="https://i.ibb.co/jf3PWRZ/american-football.png", 09:25 NCAA -  5km Salida en masa
 acestream://05004eac5955c789c41c4799cfedcf3b4468cb4a
